@@ -1,4 +1,4 @@
-export type Region = "all" | "global" | "europe" | "lisbon";
+export type Region = "all" | "market" | "countries" | "craft";
 
 export type Source = {
   name: string;

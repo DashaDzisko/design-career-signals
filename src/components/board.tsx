@@ -3,13 +3,13 @@
 import { useMemo, useState } from "react";
 import type { Card, SignalsFile, Source } from "@/lib/types";
 
-type Filter = "all" | "global" | "europe" | "lisbon" | "reading";
+type Filter = "all" | "market" | "countries" | "craft" | "reading";
 
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
-  { id: "global", label: "Global" },
-  { id: "europe", label: "Europe" },
-  { id: "lisbon", label: "Lisbon" },
+  { id: "market", label: "Market" },
+  { id: "countries", label: "Countries" },
+  { id: "craft", label: "Craft" },
   { id: "reading", label: "Reading" },
 ];
 
@@ -268,8 +268,8 @@ export function Board({ data }: { data: SignalsFile }) {
         <p>
           Last updated {data.meta.lastUpdatedLabel}. Edit{" "}
           <span className="path">data/signals.json</span> to refresh the board.
-          The 5.7% junior share is calculated from UX Jobs&apos; published counts.
-          Every other figure is copied from its linked source.
+          Every figure is copied from its linked source. Get U Hired counts
+          European Union postings. Ashney&apos;s Europe page is a separate count.
         </p>
       </footer>
     </div>

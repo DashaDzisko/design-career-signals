@@ -1,8 +1,8 @@
 # Design Career Signals
 
-A small static site for a designer in Lisbon. It reads early signals in the design job market from public posting counts, and it keeps a short list of recent articles and reports.
+A small static site on the state of design hiring in the European Union. It reads public posting counts, and it keeps a short list of the reports those counts come from.
 
-The page is a narrow grid of cards: open roles, skills, AI wording, seniority, remote and on-site, a Europe cut, and a Lisbon sample of live ads. Every figure links to the page it came from.
+The page is a narrow grid of cards: how many ads are posted, which member states carry them, seniority, pay, remote and on-site, tools, and AI wording. Every figure links to the page it came from.
 
 Source: [github.com/DashaDzisko/design-career-signals](https://github.com/DashaDzisko/design-career-signals).
 
@@ -39,7 +39,7 @@ npm run check:links
 npm run dev
 ```
 
-`npm run check` confirms the file has the fields the site expects. `npm run check:links` requests every source URL and fails on a 404 or 410. Some boards (TrueUp among them) answer automated checks with 403 even while the page is fine in a browser. Those are printed as warnings and do not fail the check.
+`npm run check` confirms the file has the fields the site expects. `npm run check:links` requests every source URL and fails on a 404 or 410. A site that answers a bot with 403 is printed as a warning and does not fail the check.
 
 A weekly refresh:
 
@@ -52,7 +52,7 @@ A weekly refresh:
 
 ### What a card can be
 
-`region` is `global`, `europe`, `lisbon`, or `all`. The filters on the page use it.
+`region` is `market`, `countries`, `craft`, or `all`. The filters on the page use it. `all` stays visible on Market, Countries, and Craft.
 
 | `type` | Use it for | Extra fields |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ A weekly refresh:
 | `metric` | One big figure | `value`, optional `direction` (`up`, `down`, `flat`), optional `calculated` |
 | `pair` | Two figures that must not be averaged | `left` and `right`, each with `value`, `label`, `note` |
 | `bands` | A few comparable blocks | `items[]` with `label`, `value` (a positive number, used only for height), `display`, `tone` (`soft`, `mid`, `dark`) |
-| `bars` | A skill or share list | `items[]` with `label`, `value` (0–100), `display` |
+| `bars` | A skill or share list | `items[]` with `label`, `value` (a positive number, used only for length), `display` |
 | `ruler` | A vertical tick scale | `items[]` with `value`, `display`, `label` |
 | `list` | Named counts | `items[]` with `label`, `value` |
 | `note` | A short reading in prose | `detail` |
@@ -77,7 +77,7 @@ Every card except `intro` needs at least one `sources` entry: `name`, `url` (htt
 - Copy the figure the source printed. Do not invent a total, a percentage, or a sample size.
 - If you calculate a share from counts the source did print, set `"calculated": true` and write the division in `detail` (`229 of 4,024`).
 - If you read ads yourself, say how many, which day, and link each posting. A handful of ads is a sample. It is not a market share.
-- Keep each board separate. TrueUp, UX Jobs, Ashney, Academy UX, and Lemonsignal do not count the same thing.
+- Keep each board separate. Get U Hired's European Union flow, Ashney's Europe page, and karriere.at do not count the same thing.
 - The live boards move every day. A number in the file is the snapshot dated in `asOf`, not a promise about tomorrow.
 
 ## Deploy to Vercel

@@ -3,8 +3,8 @@
     "name": "Design Career Signals",
     "lastUpdated": "2026-11-30",
     "lastUpdatedLabel": "30 Nov 2026",
-    "place": "Lisbon",
-    "description": "Early signals in design hiring, read from job postings. A global view, a European view, and a Lisbon sample. Every figure links to its source."
+    "place": "European Union",
+    "description": "The state of design hiring in the European Union, read from public postings. Every figure links to its source."
   },
   "cards": [
     {
@@ -12,178 +12,112 @@
       "type": "intro",
       "region": "all",
       "kicker": "Index",
-      "title": "Early signals from design ads.",
-      "detail": "Job titles, tools, AI wording, seniority, and where the work sits. Global tech companies, then Europe, then a Lisbon sample.",
-      "aside": "Boards update daily. The numbers below are the snapshot in this file.",
+      "title": "The state of design hiring in the EU.",
+      "detail": "How many product, UI, and UX ads are posted, which countries carry them, what the ads ask for, and how often they mention AI.",
+      "aside": "Two boards, kept apart. Get U Hired counts postings across the 27 member states. Ashney publishes a separate Europe page of open product designer roles.",
       "sources": []
     },
     {
-      "id": "open-design-tech",
+      "id": "eu-flow",
       "type": "metric",
-      "region": "global",
-      "kicker": "Key metrics",
-      "title": "Open design roles at tech companies",
-      "value": "1,924",
-      "detail": "Worldwide, November 2026. TrueUp places the count on the low of its own series, 0.0% from that low.",
+      "region": "market",
+      "kicker": "Market",
+      "title": "Product, UI, and UX postings in the EU",
+      "value": "2,476",
+      "detail": "Unique postings over 89 days, 31 Aug to 28 Nov 2026, across 27 countries. About 190 a week. The weekly line moved from 194 to 215.",
+      "aside": "Five weeks on that chart are estimates. The collector was down, and those weeks repeat the last healthy week.",
       "sources": [
         {
-          "name": "TrueUp Design Job Report",
-          "url": "https://www.trueup.io/design/reports",
-          "asOf": "Nov 2026"
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
+          "asOf": "30 Nov 2026"
         }
       ]
     },
     {
-      "id": "design-yoy",
+      "id": "new-roles",
       "type": "metric",
-      "region": "global",
-      "kicker": "Key metrics",
-      "title": "Design openings, year over year",
-      "value": "−28%",
+      "region": "market",
+      "kicker": "Market",
+      "title": "New product designer roles, 30 days",
+      "value": "−20%",
       "direction": "down",
-      "detail": "Product design roles at tech companies. Lenny Rachitsky puts the level at about 1,900, the lowest since that series began.",
-      "aside": "TrueUp revised its design category after March 2026, so this change belongs to the revised series. Noted by Top5Apps on 13 Nov 2026.",
+      "detail": "Ashney's Europe page. 263 new roles in the last 30 days, against 329 in the 30 days before, at the same companies. The week of 16 Nov was the quietest of eight.",
+      "aside": "This is the pace of new posts, not the EU flow above. The stock of open roles on the same page was 709, up 2% since 19 Nov.",
       "sources": [
         {
-          "name": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
-          "asOf": "10 Nov 2026"
-        },
-        {
-          "name": "Top5Apps",
-          "url": "https://top5apps.ai/news/why-design-jobs-are-falling-while-pm-jobs-rise-ai-lenny-rachitsky-job-market-report-checked/",
-          "asOf": "13 Nov 2026"
+          "name": "Ashney",
+          "url": "https://www.ashney.ai/market/design/europe",
+          "asOf": "25 Nov 2026"
         }
       ]
     },
     {
-      "id": "us-hires",
+      "id": "quiet-week",
       "type": "bands",
-      "region": "global",
-      "kicker": "Hiring",
-      "title": "Product designers hired in the US",
-      "detail": "People starting a job, at any US employer. Live Data Technologies, via Lenny Rachitsky. He describes the recent year as less than half of 2022.",
+      "region": "market",
+      "kicker": "Market",
+      "title": "New roles in two weeks",
+      "detail": "Ashney, Europe. The week of 16 Nov was 53% below the week of 26 Oct.",
       "items": [
-        { "label": "2022", "value": 27600, "display": "27,600", "tone": "soft" },
-        { "label": "Past 12 months", "value": 12600, "display": "12,600", "tone": "dark" }
+        { "label": "Week of 26 Oct", "value": 89, "display": "89", "tone": "soft" },
+        { "label": "Week of 16 Nov", "value": 42, "display": "42", "tone": "dark" }
       ],
       "sources": [
         {
-          "name": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
-          "asOf": "10 Nov 2026"
+          "name": "Ashney",
+          "url": "https://www.ashney.ai/market/design/europe",
+          "asOf": "25 Nov 2026"
         }
       ]
     },
     {
-      "id": "two-markets",
+      "id": "two-counts",
       "type": "pair",
-      "region": "global",
+      "region": "market",
       "kicker": "Scope",
-      "title": "Two counts of design hiring",
-      "detail": "One count is openings inside tech companies. The other is US postings on a general job index. They describe different markets, and both are current.",
+      "title": "A flow, and a stock",
+      "detail": "One number is postings over three months inside the European Union. The other is roles still open on one Europe report. They are not two measurements of the same pile.",
       "left": {
-        "value": "1,924",
-        "label": "Tech companies, worldwide",
-        "note": "TrueUp, Nov 2026. At the low of its series."
+        "value": "2,476",
+        "label": "EU postings, 89 days",
+        "note": "Get U Hired. Product design, UI, and UX. 31 Aug to 28 Nov 2026."
       },
       "right": {
-        "value": "20,726",
-        "label": "US product design postings",
-        "note": "Academy UX via Adzuna, Oct 2026. Up 22.8% from July."
+        "value": "709",
+        "label": "Open roles, Ashney Europe",
+        "note": "519 companies, 25 Nov 2026. Product designer roles still open."
       },
       "sources": [
         {
-          "name": "TrueUp",
-          "url": "https://www.trueup.io/design/reports",
-          "asOf": "Nov 2026"
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
+          "asOf": "30 Nov 2026"
         },
         {
-          "name": "Academy UX",
-          "url": "https://www.academyux.com/ux-job-market-hot-or-not",
-          "asOf": "1 Nov 2026"
+          "name": "Ashney",
+          "url": "https://www.ashney.ai/market/design/europe",
+          "asOf": "25 Nov 2026"
         }
       ]
     },
     {
-      "id": "who-hires",
-      "type": "list",
-      "region": "global",
-      "kicker": "Employers",
-      "title": "Most open design roles in tech",
-      "detail": "Open design jobs, not hires. TrueUp's company table for November 2026.",
-      "items": [
-        { "label": "Amazon", "value": "89" },
-        { "label": "TikTok", "value": "47" },
-        { "label": "Apple", "value": "41" },
-        { "label": "Google", "value": "35" },
-        { "label": "Meta", "value": "31" }
-      ],
-      "sources": [
-        {
-          "name": "TrueUp",
-          "url": "https://www.trueup.io/design/reports",
-          "asOf": "Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "where-openings",
-      "type": "list",
-      "region": "global",
-      "kicker": "Place",
-      "title": "Where the tech openings sit",
-      "detail": "TrueUp's location table. London is the European city in the top ten. A Lisbon search is a different market from this list.",
-      "items": [
-        { "label": "United States", "value": "1,090" },
-        { "label": "San Francisco Bay Area", "value": "463" },
-        { "label": "New York City", "value": "303" },
-        { "label": "United Kingdom", "value": "138" },
-        { "label": "London", "value": "104" }
-      ],
-      "sources": [
-        {
-          "name": "TrueUp",
-          "url": "https://www.trueup.io/design/reports",
-          "asOf": "Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "tech-seniority",
+      "id": "seniority",
       "type": "bands",
-      "region": "global",
+      "region": "market",
       "kicker": "Seniority",
-      "title": "Level mix at tech companies",
-      "detail": "Shares from TrueUp's level table. The three bands below are the large slices.",
-      "aside": "Also in that table: internship 4.1% (78), director 2.7% (51), VP 0.7% (13).",
+      "title": "Who the EU ads are aimed at",
+      "detail": "Get U Hired, the same 2,476 postings. Mid-senior is the large slice.",
+      "aside": "Also on that page: internship 7%, executive 1%, director 1%.",
       "items": [
-        { "label": "Senior++", "value": 16.1, "display": "16.1%", "tone": "soft" },
-        { "label": "Entry and mid", "value": 33.6, "display": "33.6%", "tone": "mid" },
-        { "label": "Senior", "value": 42.8, "display": "42.8%", "tone": "dark" }
+        { "label": "Entry", "value": 18, "display": "18%", "tone": "soft" },
+        { "label": "Associate", "value": 14, "display": "14%", "tone": "mid" },
+        { "label": "Mid-senior", "value": 59, "display": "59%", "tone": "dark" }
       ],
       "sources": [
         {
-          "name": "TrueUp",
-          "url": "https://www.trueup.io/design/reports",
-          "asOf": "Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "junior-share",
-      "type": "metric",
-      "region": "global",
-      "kicker": "Seniority",
-      "title": "Junior or entry roles",
-      "value": "5.7%",
-      "calculated": true,
-      "detail": "229 of 4,024 open roles on the UX Jobs board. The share is 229 divided by 4,024, from counts published on 30 Nov 2026. UX Jobs did not print this percentage.",
-      "aside": "TrueUp folds entry and mid together, at 33.6%. The two boards are not the same cut.",
-      "sources": [
-        {
-          "name": "UX Jobs",
-          "url": "https://jobs.uxjobs.io/trends/",
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
           "asOf": "30 Nov 2026"
         }
       ]
@@ -191,341 +125,379 @@
     {
       "id": "workplace",
       "type": "bands",
-      "region": "global",
+      "region": "market",
       "kicker": "Workplace",
-      "title": "Remote, hybrid, on-site",
-      "detail": "UX Jobs, among the 2,395 of 4,024 roles that state a workplace.",
+      "title": "Where the EU ads say the work sits",
+      "detail": "Get U Hired. On-site is 63%. Fully remote and hybrid are 18% each. The page calls the flexible share 37%.",
+      "aside": "63, 18, and 18 add to 99. That is the page's rounding.",
       "items": [
-        { "label": "Hybrid", "value": 40, "display": "40%", "tone": "soft" },
-        { "label": "Remote", "value": 34, "display": "34%", "tone": "mid" },
-        { "label": "On-site", "value": 26, "display": "26%", "tone": "dark" }
+        { "label": "Remote", "value": 18, "display": "18%", "tone": "soft" },
+        { "label": "Hybrid", "value": 18, "display": "18%", "tone": "mid" },
+        { "label": "On-site", "value": 63, "display": "63%", "tone": "dark" }
       ],
       "sources": [
         {
-          "name": "UX Jobs",
-          "url": "https://jobs.uxjobs.io/trends/",
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
           "asOf": "30 Nov 2026"
         }
       ]
     },
     {
-      "id": "remote-tech",
-      "type": "metric",
-      "region": "global",
+      "id": "remote-pair",
+      "type": "pair",
+      "region": "market",
       "kicker": "Workplace",
-      "title": "Tech design roles with a remote option",
-      "value": "19.2%",
-      "detail": "TrueUp's remote index for design jobs at tech companies. A remote option, not a fully remote role.",
+      "title": "Remote, on two boards",
+      "detail": "Ashney counts open product designer roles that say remote. Get U Hired splits the EU flow into fully remote and hybrid.",
+      "left": {
+        "value": "14%",
+        "label": "Remote, Ashney Europe",
+        "note": "Open roles, 25 Nov 2026. Up 2 points from the previous weekly issue."
+      },
+      "right": {
+        "value": "18%",
+        "label": "Fully remote, EU flow",
+        "note": "Plus 18% hybrid. Get U Hired, 31 Aug to 28 Nov 2026."
+      },
       "sources": [
         {
-          "name": "TrueUp",
-          "url": "https://www.trueup.io/design/reports",
-          "asOf": "Nov 2026"
+          "name": "Ashney",
+          "url": "https://www.ashney.ai/market/design/europe",
+          "asOf": "25 Nov 2026"
+        },
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
+          "asOf": "30 Nov 2026"
         }
       ]
     },
     {
-      "id": "posted-pay",
+      "id": "pay",
       "type": "metric",
-      "region": "global",
+      "region": "market",
       "kicker": "Pay",
-      "title": "Median posted pay, USD only",
-      "value": "$180k",
-      "detail": "Median of 1,205 UX Jobs postings that publish a USD range. Junior or entry lists at $82k. Senior lists at $166k.",
-      "aside": "A US-dollar board. It is not a Lisbon salary band.",
+      "title": "Median advertised pay in the EU",
+      "value": "€56,000",
+      "detail": "Get U Hired, from 355 product, UI, and UX postings that stated a range, 30 Nov 2025 to 30 Nov 2026. A quarter of those ranges sit above €73,287. One in ten sits above €90,000.",
+      "aside": "The page converts published ranges into euro from US dollars, and updates the conversion daily. A stated range is not a salary paid. The 89-day summary on the same page says 7% of postings disclose pay. That is a different window from the 355.",
       "sources": [
         {
-          "name": "UX Jobs",
-          "url": "https://jobs.uxjobs.io/trends/",
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
           "asOf": "30 Nov 2026"
         }
       ]
     },
     {
-      "id": "ai-ruler",
-      "type": "ruler",
-      "region": "global",
-      "kicker": "Wording",
-      "title": "How often ads mention AI",
-      "detail": "Four published counts. Each one asks a different question. Tick length follows the share. Ticks are spaced evenly so the labels stay readable.",
-      "items": [
+      "id": "pay-pair",
+      "type": "pair",
+      "region": "market",
+      "kicker": "Pay",
+      "title": "Germany and France, advertised",
+      "detail": "Median of the ranges each country page could read, over the year to 30 Nov 2026. Same conversion from US dollars.",
+      "left": {
+        "value": "€64,500",
+        "label": "Germany",
+        "note": "64 postings with a range. Upper quartile €80,000."
+      },
+      "right": {
+        "value": "€48,750",
+        "label": "France",
+        "note": "80 postings with a range. Upper quartile €57,750."
+      },
+      "sources": [
         {
-          "value": 46,
-          "display": "46",
-          "label": "Software companies. Ads that ask the designer to use AI. 875 ads."
+          "name": "Get U Hired, Germany",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
+          "asOf": "30 Nov 2026"
         },
         {
-          "value": 22,
-          "display": "22",
-          "label": "Austria, graphic and design. An AI keyword on karriere.at, first half of 2026."
-        },
-        {
-          "value": 20,
-          "display": "20",
-          "label": "UX Jobs, worldwide. Working with AI, in 3,953 descriptions."
-        },
-        {
-          "value": 19,
-          "display": "19",
-          "label": "Europe, product designer. AI and machine learning named, in 688 ads."
+          "name": "Get U Hired, France",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
+          "asOf": "30 Nov 2026"
         }
+      ]
+    },
+    {
+      "id": "countries",
+      "type": "bars",
+      "region": "countries",
+      "kicker": "Countries",
+      "title": "Postings by member state",
+      "detail": "Each bar is that country's own Get U Hired page, read on 30 Nov 2026. Germany and France are also the two markets named on the EU page.",
+      "aside": "Windows are 87 to 89 days and do not start on the same Monday. Spain is 29 Aug to 24 Nov. Italy is 3 Sep to 29 Nov. Do not add the bars into the 2,476.",
+      "items": [
+        { "label": "Germany", "value": 421, "display": "421" },
+        { "label": "France", "value": 418, "display": "418" },
+        { "label": "Spain", "value": 250, "display": "250" },
+        { "label": "Netherlands", "value": 249, "display": "249" },
+        { "label": "Sweden", "value": 171, "display": "171" },
+        { "label": "Poland", "value": 166, "display": "166" },
+        { "label": "Italy", "value": 120, "display": "120" }
       ],
       "sources": [
         {
-          "name": "Lemonsignal",
-          "url": "https://lemonsignal.io/ai-skills-in-job-ads-2026/design/",
-          "asOf": "15 Nov 2026"
+          "name": "Germany",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
+          "asOf": "1 Sep–29 Nov"
         },
         {
-          "name": "karriere.at",
-          "url": "https://content.karriere.at/assets/downloads/Presse/PI_karriere_at_KI-Jobs_Update_260921.pdf",
-          "asOf": "21 Sep 2026"
+          "name": "France",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
+          "asOf": "24 Aug–20 Nov"
         },
         {
-          "name": "UX Jobs",
-          "url": "https://jobs.uxjobs.io/trends/",
-          "asOf": "30 Nov 2026"
+          "name": "Spain",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
+          "asOf": "29 Aug–24 Nov"
         },
         {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
+          "name": "Netherlands",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
+          "asOf": "29 Aug–26 Nov"
+        },
+        {
+          "name": "Sweden",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
+          "asOf": "24 Aug–20 Nov"
+        },
+        {
+          "name": "Poland",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
+          "asOf": "3 Sep–30 Nov"
+        },
+        {
+          "name": "Italy",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
+          "asOf": "3 Sep–29 Nov"
         }
       ]
     },
     {
-      "id": "ai-requirement",
-      "type": "metric",
-      "region": "global",
-      "kicker": "Wording",
-      "title": "Software ads that ask for AI use",
-      "value": "46%",
-      "detail": "875 design ads on the public boards of 1,314 software companies. 18% put it in requirement language: must, expected, daily, or proficient. Design ranked first of the 11 roles Lemonsignal tracks. The cross-role figure is 26%.",
-      "sources": [
-        {
-          "name": "Lemonsignal",
-          "url": "https://lemonsignal.io/ai-skills-in-job-ads-2026/design/",
-          "asOf": "15 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "named-tools",
+      "id": "pace",
       "type": "list",
-      "region": "global",
-      "kicker": "Tools",
-      "title": "AI tools named in design ads",
-      "detail": "Counts of ads, among the design ads that ask for AI. 33% of those ads name a tool. Cursor is named most, then Claude, then Claude Code.",
+      "region": "countries",
+      "kicker": "Countries",
+      "title": "Weekly pace, start of the window to the end",
+      "detail": "Get U Hired's own reading of each chart. The EU line rose. Spain's fell the most of this set.",
+      "aside": "Five weeks on each of these charts are estimates, carried forward while the collector was down.",
       "items": [
-        { "label": "Cursor", "value": "74" },
-        { "label": "Claude", "value": "68" },
-        { "label": "Claude Code", "value": "53" }
+        { "label": "European Union", "value": "194 → 215" },
+        { "label": "France", "value": "28 → 37" },
+        { "label": "Netherlands", "value": "16 → 26" },
+        { "label": "Sweden", "value": "17 → 20" },
+        { "label": "Poland", "value": "8 → 14" },
+        { "label": "Germany", "value": "37 → 35" },
+        { "label": "Italy", "value": "12 → 8" },
+        { "label": "Spain", "value": "30 → 14" }
       ],
       "sources": [
         {
-          "name": "Lemonsignal",
-          "url": "https://lemonsignal.io/ai-skills-in-job-ads-2026/design/",
-          "asOf": "15 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "skill-asks",
-      "type": "bars",
-      "region": "global",
-      "kicker": "Skills",
-      "title": "What design descriptions ask for",
-      "detail": "Share of 3,953 UX Jobs descriptions. A role counts once per skill. Data and testing is 5%. Motion is 4%.",
-      "items": [
-        { "label": "Prototyping", "value": 35, "display": "35%" },
-        { "label": "Design systems", "value": 26, "display": "26%" },
-        { "label": "Working with AI", "value": 20, "display": "20%" },
-        { "label": "User research", "value": 17, "display": "17%" },
-        { "label": "Figma", "value": 16, "display": "16%" },
-        { "label": "Accessibility", "value": 10, "display": "10%" },
-        { "label": "Mobile apps", "value": 6, "display": "6%" },
-        { "label": "Front-end code", "value": 4, "display": "4%" }
-      ],
-      "sources": [
+          "name": "Get U Hired, EU",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
+          "asOf": "30 Nov 2026"
+        },
         {
-          "name": "UX Jobs",
-          "url": "https://jobs.uxjobs.io/trends/",
+          "name": "Germany",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "France",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Spain",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Netherlands",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Sweden",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Poland",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Italy",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
           "asOf": "30 Nov 2026"
         }
       ]
     },
     {
-      "id": "wording",
-      "type": "quotes",
-      "region": "global",
-      "kicker": "Wording",
-      "title": "Lines from software-company ads",
-      "detail": "Lemonsignal quoted these from live ads on 15 Nov 2026. They show the ask, which is daily use, named tools, and prototypes made earlier.",
-      "quotes": [
-        {
-          "text": "Hands-on experience using AI coding tools (Claude Code, Codex, Gemini CLI, Factory, etc.) as a core part of your daily workflow, with a strong sense of what AI can and will be able to do.",
-          "role": "Founding Designer",
-          "org": "Concourse"
-        },
-        {
-          "text": "Hands-on, current experience with generative AI creative tools & models like Flora, Krea, Figma AI, Claude, NanoBanana, GPT Image, Seedance, etc as a required, everyday part of your workflow, not a nice-to-have.",
-          "role": "Creative, graphic design",
-          "org": "Superside"
-        },
-        {
-          "text": "You will use approved tools such as Claude and Codex to clarify problems, explore workflows, identify risks and edge cases, and create realistic prototypes earlier in the design process.",
-          "role": "Senior Product Designer",
-          "org": "Oscar"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Lemonsignal",
-          "url": "https://lemonsignal.io/ai-skills-in-job-ads-2026/design/",
-          "asOf": "15 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "pm-ratio",
-      "type": "metric",
-      "region": "global",
-      "kicker": "Mix",
-      "title": "Open PM roles per open design role",
-      "value": "3.8",
-      "detail": "Tech companies. The ratio was 2.6 earlier in 2026 and 1.9 in early 2023.",
-      "sources": [
-        {
-          "name": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
-          "asOf": "10 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "uxr-open",
-      "type": "metric",
-      "region": "global",
-      "kicker": "Research",
-      "title": "Open UX research roles in tech",
-      "value": "108",
-      "detail": "TrueUp, November 2026, 1.9% above a low of 106. Set next to 1,924 open design roles on the same kind of board. Senior is 48% of the research level table. Senior++ is 16.7%.",
-      "sources": [
-        {
-          "name": "TrueUp UX Research",
-          "url": "https://www.trueup.io/ux-research/reports",
-          "asOf": "Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "uxr-hires",
-      "type": "metric",
-      "region": "global",
-      "kicker": "Research",
-      "title": "US research hires versus 2022",
-      "value": "−66%",
-      "direction": "down",
-      "detail": "About 1,800 user researchers hired in the US over the past 12 months. Lenny describes the drop from 2022 as 66%, steeper than the fall in product-design hires.",
-      "sources": [
-        {
-          "name": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
-          "asOf": "10 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "uxr-early",
-      "type": "metric",
-      "region": "global",
-      "kicker": "Research",
-      "title": "Early-career research postings",
-      "value": "10%",
-      "detail": "Of 1,593 UX research postings read by Brian Utesch in June and July 2026. Mid-level 25%, senior 43%, management 17%, executive 5%. Reported by The Voice of User.",
-      "sources": [
-        {
-          "name": "The Voice of User",
-          "url": "https://www.thevoiceofuser.com/who-is-getting-hired-in-ux-research-in-2026-and-what-theyre-getting-paid/",
-          "asOf": "16 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "design-engineering",
-      "type": "bands",
-      "region": "global",
-      "kicker": "Titles",
-      "title": "Design engineering postings, US",
-      "detail": "Academy UX's Adzuna table. October's note puts the monthly rise in AI product design and design engineering at 15%. The design-engineering column moves from 2,977 in September to 3,423 in October.",
-      "aside": "On the same table, product design was 20,726 in October. The hybrid title is growing inside a larger design market.",
-      "items": [
-        { "label": "Feb 2026", "value": 1386, "display": "1,386", "tone": "soft" },
-        { "label": "Oct 2026", "value": 3423, "display": "3,423", "tone": "dark" }
-      ],
-      "sources": [
-        {
-          "name": "Academy UX",
-          "url": "https://www.academyux.com/ux-job-market-hot-or-not",
-          "asOf": "1 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "weekly-ai",
-      "type": "metric",
-      "region": "global",
-      "kicker": "Survey",
-      "title": "Designers using AI weekly",
-      "value": "91%",
-      "detail": "Up from 54% in the prior year's report. 75% say they use it daily. Designer Fund and Foundation Capital, more than 900 designers in 60+ countries.",
-      "aside": "A survey of designers. Separate from the job-ad counts on the other cards. The average designer in the survey uses 7 off-the-shelf AI tools, up from 3.",
-      "sources": [
-        {
-          "name": "Designer Fund",
-          "url": "https://designerfund.com/blog/ai-in-design-2026",
-          "asOf": "20 May 2026"
-        }
-      ]
-    },
-    {
-      "id": "expectations",
-      "type": "note",
-      "region": "global",
-      "kicker": "Survey",
-      "title": "The hiring bar, in the same survey",
-      "detail": "Half of design leaders are putting more weight on AI fluency. 5% are putting less weight on execution quality. Half of designers said they have shipped AI-generated code to production. 65% said they have taken on more product or engineering work, and 40% said PMs and engineers are doing more design. 73% feel expectations rising around output, quality, and speed. 28% of leaders say the company has formally changed evaluation, pay, or hiring.",
-      "sources": [
-        {
-          "name": "Designer Fund",
-          "url": "https://designerfund.com/blog/ai-in-design-2026",
-          "asOf": "20 May 2026"
-        }
-      ]
-    },
-    {
-      "id": "europe-open",
-      "type": "metric",
-      "region": "europe",
-      "kicker": "Europe",
-      "title": "Open product designer roles",
-      "value": "709",
-      "detail": "519 companies, as of 25 Nov 2026. New roles fell 20% over 30 days: 263, against 329 in the 30 days before. The week of 16 Nov was the quietest of eight.",
-      "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "europe-skills",
+      "id": "onsite",
       "type": "bars",
-      "region": "europe",
-      "kicker": "Europe",
-      "title": "Skills named in Europe",
-      "detail": "Ask rate among 688 product designer postings read in full. Figma leads. AI and machine learning is second, ahead of the Adobe tools.",
+      "region": "countries",
+      "kicker": "Workplace",
+      "title": "Share of ads that say on-site",
+      "detail": "Get U Hired country pages. The Netherlands and Sweden are the most on-site in this set. Spain is the least.",
+      "items": [
+        { "label": "Netherlands", "value": 78, "display": "78%" },
+        { "label": "Sweden", "value": 78, "display": "78%" },
+        { "label": "Poland", "value": 73, "display": "73%" },
+        { "label": "France", "value": 67, "display": "67%" },
+        { "label": "Italy", "value": 57, "display": "57%" },
+        { "label": "Germany", "value": 54, "display": "54%" },
+        { "label": "Spain", "value": 44, "display": "44%" }
+      ],
+      "sources": [
+        {
+          "name": "Netherlands",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Sweden",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Poland",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "France",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Italy",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Germany",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Spain",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "italy-level",
+      "type": "pair",
+      "region": "countries",
+      "kicker": "Seniority",
+      "title": "Italy does not match the EU mix",
+      "detail": "On the EU page, mid-senior is the largest slice. On the Italy page, entry level is.",
+      "left": {
+        "value": "46%",
+        "label": "Entry level, Italy",
+        "note": "120 postings, 3 Sep to 29 Nov 2026. Mid-senior there is 29%."
+      },
+      "right": {
+        "value": "59%",
+        "label": "Mid-senior, EU",
+        "note": "2,476 postings, 31 Aug to 28 Nov 2026. Entry level is 18%."
+      },
+      "sources": [
+        {
+          "name": "Get U Hired, Italy",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
+          "asOf": "30 Nov 2026"
+        },
+        {
+          "name": "Get U Hired, EU",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "sectors",
+      "type": "list",
+      "region": "countries",
+      "kicker": "Employers",
+      "title": "Largest sector on each country page",
+      "detail": "Share of that country's product, UI, and UX postings. Consulting leads four of these seven. Germany and the Netherlands lead with online services.",
+      "items": [
+        { "label": "Italy, consulting", "value": "39%" },
+        { "label": "Spain, consulting", "value": "38%" },
+        { "label": "Poland, consulting", "value": "37%" },
+        { "label": "France, consulting", "value": "32%" },
+        { "label": "Germany, online services", "value": "27%" },
+        { "label": "Sweden, consulting", "value": "21%" },
+        { "label": "Netherlands, online services", "value": "18%" }
+      ],
+      "sources": [
+        {
+          "name": "Italy",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
+          "asOf": "47 of 120"
+        },
+        {
+          "name": "Spain",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
+          "asOf": "95 of 250"
+        },
+        {
+          "name": "Poland",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
+          "asOf": "61 of 166"
+        },
+        {
+          "name": "France",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
+          "asOf": "134 of 418"
+        },
+        {
+          "name": "Germany",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
+          "asOf": "112 of 421"
+        },
+        {
+          "name": "Sweden",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
+          "asOf": "36 of 171"
+        },
+        {
+          "name": "Netherlands",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
+          "asOf": "45 of 249"
+        }
+      ]
+    },
+    {
+      "id": "figma",
+      "type": "metric",
+      "region": "craft",
+      "kicker": "Craft",
+      "title": "EU postings that name Figma",
+      "value": "1,630",
+      "detail": "Of the 2,476 product, UI, and UX postings. CSS is next, in 284. The page names HTML in the same opening sentence and does not print a count for it.",
+      "sources": [
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "ashney-skills",
+      "type": "bars",
+      "region": "craft",
+      "kicker": "Craft",
+      "title": "Tools named in open European roles",
+      "detail": "Ashney, ask rate among 688 product designer postings read in full. AI and machine learning is second, ahead of the Adobe tools.",
+      "aside": "Ways of working, kept separate on that page: Agile 9%, Jira 3%. Industries named: SaaS 7%, gaming 5%, e-commerce 4%.",
       "items": [
         { "label": "Figma", "value": 44, "display": "44%" },
         { "label": "AI and machine learning", "value": 19, "display": "19%" },
@@ -543,44 +515,13 @@
       ]
     },
     {
-      "id": "europe-remote",
+      "id": "years",
       "type": "metric",
-      "region": "europe",
-      "kicker": "Europe",
-      "title": "European roles that say remote",
-      "value": "14%",
-      "detail": "Product designer postings. Up 2 points from Ashney's previous weekly issue. A different measure from TrueUp's 19.2% remote-option index.",
-      "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "europe-years",
-      "type": "metric",
-      "region": "europe",
-      "kicker": "Europe",
-      "title": "Years asked, when a posting states them",
+      "region": "craft",
+      "kicker": "Craft",
+      "title": "Years asked, when an ad states them",
       "value": "5 yrs",
-      "detail": "The middle minimum in European product designer ads. 49% of open roles state a number. 7% ask for 10 years or more.",
-      "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "europe-employers",
-      "type": "note",
-      "region": "europe",
-      "kicker": "Europe",
-      "title": "No single employer holds the board",
-      "detail": "The eight companies with the most open product designer roles hold 10% of the 709. EY and PwC are on that list, with 6 roles each. The work is spread across 519 companies, including consultancies.",
+      "detail": "The middle minimum on Ashney's Europe page. 49% of open roles state a number. 7% ask for 10 years or more.",
       "sources": [
         {
           "name": "Ashney",
@@ -592,12 +533,12 @@
     {
       "id": "austria-ai",
       "type": "metric",
-      "region": "europe",
-      "kicker": "Europe",
+      "region": "craft",
+      "kicker": "Craft",
       "title": "Austrian design ads with an AI keyword",
       "value": "22%",
       "detail": "Graphic and design ads on karriere.at, January through June 2026. The highest share of any field. IT was 18%. Across every field, 5% of ads matched the study's AI word list.",
-      "aside": "A keyword count, covering graphic design as well as product design, on one Austrian board. The press release is in German.",
+      "aside": "One Austrian board, and a keyword count. It covers graphic design as well as product design. The press release is in German. It is not the 19% on Ashney's Europe page.",
       "sources": [
         {
           "name": "karriere.at",
@@ -607,73 +548,25 @@
       ]
     },
     {
-      "id": "lisbon-sample",
-      "type": "sample",
-      "region": "lisbon",
-      "kicker": "Lisbon",
-      "title": "Five ads opened on 30 Nov 2026",
-      "detail": "Design postings that list Lisbon. Three ask for AI in the work or in the product. Two consultancy briefs stay with classic UX. The word junior appears in none of the five titles.",
-      "aside": "A reading of five ads. Too small to stand in for the Lisbon market.",
-      "rows": [
-        {
-          "org": "Bounce",
-          "role": "Senior Product Designer",
-          "where": "Lisbon · hybrid",
-          "finding": "“AI is already part of how you work. You prototype, research and explore with AI tools every week.” The team names Claude Code next to Figma.",
-          "tone": "workflow",
-          "url": "https://jobs.ashbyhq.com/Bounce/a787155b-7784-41df-9e5f-a845615a6aa7"
-        },
-        {
-          "org": "npv labs",
-          "role": "Product Designer",
-          "where": "Lisbon or New York · 5+ years",
-          "finding": "Prototype early, often with AI tools, then cover every state in Figma and stay through launch.",
-          "tone": "workflow",
-          "url": "https://jobs.ashbyhq.com/npv/e0f0a881-5b09-4ed9-8a0e-578e4d2413d9"
-        },
-        {
-          "org": "Forethought",
-          "role": "Lead Product Designer",
-          "where": "Lisbon, Berlin, or Kraków · 7+ years · posted 18 Nov 2026",
-          "finding": "Asks for experience designing generative AI workflows, including transparency, user control, and error recovery. The ad is filed under Forethought and opens with “Join us at Zendesk.”",
-          "tone": "product",
-          "url": "https://jobs.8vc.com/companies/forethought/jobs/100173231-lead-product-designer"
-        },
-        {
-          "org": "Devoteam",
-          "role": "UX/UI Designer",
-          "where": "Lisbon · hybrid · 2+ years",
-          "finding": "Figma, user research, usability testing, a design system, WCAG, and basic HTML/CSS. No AI tool is named.",
-          "tone": "classic",
-          "url": "https://jobs.smartrecruiters.com/devoteam/744000162268469"
-        },
-        {
-          "org": "EY",
-          "role": "Service Designer, Experienced Consultant",
-          "where": "Lisbon · 1–3 years · posted 9 Nov 2026",
-          "finding": "Interviews, workshops, journeys, service blueprints, and Figma, FigJam, or similar. No AI tool is named. The title says Experienced Consultant.",
-          "tone": "classic",
-          "url": "https://careers.ey.com/ey/job/Lisbon-Service-Designer-Experienced-Consultant-Lisb-1349-066/1415727533/"
-        }
+      "id": "employers",
+      "type": "list",
+      "region": "craft",
+      "kicker": "Employers",
+      "title": "Most open product designer roles",
+      "detail": "Ashney's Europe page, 25 Nov 2026. The eight largest together hold 10% of the 709. The work is spread across 519 companies.",
+      "items": [
+        { "label": "Dutch central government", "value": "13" },
+        { "label": "Nordic Investin Group", "value": "13" },
+        { "label": "Deploja AB", "value": "9" },
+        { "label": "Capgemini", "value": "8" },
+        { "label": "Dept", "value": "7" },
+        { "label": "iLogos", "value": "7" },
+        { "label": "EY", "value": "6" },
+        { "label": "PwC", "value": "6" }
       ],
       "sources": [
         {
-          "name": "Postings read 30 Nov 2026",
-          "url": "https://jobs.ashbyhq.com/Bounce/a787155b-7784-41df-9e5f-a845615a6aa7",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "lisbon-gap",
-      "type": "note",
-      "region": "lisbon",
-      "kicker": "Lisbon",
-      "title": "No city-wide total this week",
-      "detail": "This file has no public Lisbon-wide count of design postings. The closest published European figure is 709 open product designer roles, on the Europe view. The local signal is the wording of the five ads above: product companies in Lisbon are writing AI into the weekly craft, while two large consultancies are still hiring a classic UX brief.",
-      "sources": [
-        {
-          "name": "Ashney, Europe",
+          "name": "Ashney",
           "url": "https://www.ashney.ai/market/design/europe",
           "asOf": "25 Nov 2026"
         }
@@ -685,17 +578,17 @@
       "region": "all",
       "kicker": "Method",
       "title": "How to read a number here",
-      "detail": "Each figure keeps the board it came from. TrueUp counts open roles at tech companies. UX Jobs counts a global design board. Ashney reads product designer postings in Europe. Academy UX uses the US Adzuna index. Lemonsignal reads software-company ads. A percent on one card is a different question from a percent on the next.",
-      "aside": "The only calculated share is the 5.7% junior card: 229 divided by 4,024. Everything else is copied from the linked source. Last updated 30 Nov 2026.",
+      "detail": "Get U Hired counts unique public postings for product design, UI, and UX over about 89 days, inside the European Union or one member state. Ashney counts product designer roles still open on its Europe page. karriere.at counted AI keywords in Austrian ads for the first half of 2026. A percent on one card is a different question from a percent on the next.",
+      "aside": "No figure on this board is calculated. Country pages were read on 30 Nov 2026 and the live pages move daily. Last updated 30 Nov 2026.",
       "sources": [
         {
-          "name": "TrueUp",
-          "url": "https://www.trueup.io/design/reports",
-          "asOf": "Nov 2026"
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
+          "asOf": "30 Nov 2026"
         },
         {
-          "name": "UX Jobs",
-          "url": "https://jobs.uxjobs.io/trends/",
+          "name": "Get U Hired, method",
+          "url": "https://getuhired.co/methodology",
           "asOf": "30 Nov 2026"
         },
         {
@@ -704,219 +597,49 @@
           "asOf": "25 Nov 2026"
         },
         {
-          "name": "Academy UX",
-          "url": "https://www.academyux.com/ux-job-market-hot-or-not",
-          "asOf": "1 Nov 2026"
-        },
-        {
-          "name": "Lemonsignal",
-          "url": "https://lemonsignal.io/ai-skills-in-job-ads-2026/design/",
-          "asOf": "15 Nov 2026"
+          "name": "karriere.at",
+          "url": "https://content.karriere.at/assets/downloads/Presse/PI_karriere_at_KI-Jobs_Update_260921.pdf",
+          "asOf": "21 Sep 2026"
         }
       ]
     },
     {
-      "id": "read-lenny",
+      "id": "read-eu",
       "type": "reading",
-      "region": "global",
-      "kicker": "Report",
-      "title": "State of the tech job market, late 2026",
-      "detail": "Lenny Rachitsky on TrueUp openings and Live Data Technologies hires. Design at a series low, research down harder, and more open PM roles per design role.",
-      "sources": [
-        {
-          "name": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
-          "asOf": "10 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-trueup-design",
-      "type": "reading",
-      "region": "global",
+      "region": "market",
       "kicker": "Board",
-      "title": "TrueUp design job report",
-      "detail": "Live count of open design jobs at tech companies, with location, level, sector, and the remote index.",
+      "title": "Product design, UI, and UX jobs in the EU",
+      "detail": "Get U Hired's European Union page: the 89-day flow, seniority, workplace, advertised pay, and the Figma count.",
       "sources": [
         {
-          "name": "TrueUp",
-          "url": "https://www.trueup.io/design/reports",
-          "asOf": "Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-trueup-uxr",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Board",
-      "title": "TrueUp UX research report",
-      "detail": "The same style of count for dedicated UX research roles at tech companies. A very small book next to design.",
-      "sources": [
-        {
-          "name": "TrueUp",
-          "url": "https://www.trueup.io/ux-research/reports",
-          "asOf": "Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-uxjobs",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Board",
-      "title": "UX Jobs hiring trends",
-      "detail": "Daily rollup of a global UX and product-design board: seniority, workplace, skills, and posted USD pay.",
-      "sources": [
-        {
-          "name": "UX Jobs",
-          "url": "https://jobs.uxjobs.io/trends/",
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
           "asOf": "30 Nov 2026"
         }
       ]
     },
     {
-      "id": "read-lemon",
+      "id": "read-method",
       "type": "reading",
-      "region": "global",
-      "kicker": "Study",
-      "title": "AI skills in design job ads",
-      "detail": "Lemonsignal's read of design ads at software companies, including which tools the ads name and how often the ask is phrased as a requirement.",
+      "region": "market",
+      "kicker": "Method",
+      "title": "How Get U Hired counts a posting",
+      "detail": "Public ads, deduplicated per employer, rebuilt daily. The published figures are aggregates, not the ads themselves.",
       "sources": [
         {
-          "name": "Lemonsignal",
-          "url": "https://lemonsignal.io/ai-skills-in-job-ads-2026/design/",
-          "asOf": "15 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-academy",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Index",
-      "title": "UX job market, October 2026",
-      "detail": "Academy UX's US Adzuna index. Useful as the broad market next to the tech-company counts, including the design-engineering series.",
-      "sources": [
-        {
-          "name": "Academy UX",
-          "url": "https://www.academyux.com/ux-job-market-hot-or-not",
-          "asOf": "1 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-designer-fund",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Survey",
-      "title": "AI in Design 2026: the inflection point",
-      "detail": "Designer Fund's write-up of the survey with Foundation Capital. Weekly AI use, leaders' hiring bar, and designers shipping code.",
-      "sources": [
-        {
-          "name": "Designer Fund",
-          "url": "https://designerfund.com/blog/ai-in-design-2026",
-          "asOf": "20 May 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-report-site",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Report",
-      "title": "AI in Design report",
-      "detail": "The report site behind that survey, including team stories from Anthropic, Linear, Notion, Shopify, and Stripe.",
-      "sources": [
-        {
-          "name": "AI in Design",
-          "url": "https://stateofaidesign.com/",
-          "asOf": "2026"
-        }
-      ]
-    },
-    {
-      "id": "read-nng",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Essay",
-      "title": "State of UX in 2026",
-      "detail": "Nielsen Norman Group's January field note. The market feels steadier than the layoff years, and entry-level roles are still the scarce ones.",
-      "sources": [
-        {
-          "name": "Nielsen Norman Group",
-          "url": "https://www.nngroup.com/articles/state-of-ux-2026/",
-          "asOf": "16 Jan 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-voice",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Essay",
-      "title": "Who is getting hired in UX research",
-      "detail": "The Voice of User on the seniority, data skills, and AI-product work inside a much smaller research hiring market.",
-      "sources": [
-        {
-          "name": "The Voice of User",
-          "url": "https://www.thevoiceofuser.com/who-is-getting-hired-in-ux-research-in-2026-and-what-theyre-getting-paid/",
-          "asOf": "16 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-top5",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Check",
-      "title": "A close read of Lenny's design numbers",
-      "detail": "Top5Apps checks the headline figures and flags TrueUp's revised design category, which matters before anyone compares this year with 2023.",
-      "sources": [
-        {
-          "name": "Top5Apps",
-          "url": "https://top5apps.ai/news/why-design-jobs-are-falling-while-pm-jobs-rise-ai-lenny-rachitsky-job-market-report-checked/",
-          "asOf": "13 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-heaton",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Essay",
-      "title": "Design engineering, for design leaders",
-      "detail": "Carl Heaton on hybrid titles. A review of postings, interviews, and teams, covering material from July 2025 through July 2026.",
-      "sources": [
-        {
-          "name": "Carl Heaton",
-          "url": "https://carlheaton.work/insights/shift-left-ship-right-design-engineering",
-          "asOf": "2026"
-        }
-      ]
-    },
-    {
-      "id": "read-builder",
-      "type": "reading",
-      "region": "global",
-      "kicker": "Essay",
-      "title": "The product builder emerges",
-      "detail": "Memorisely on the product-builder title: one person taking a problem through strategy, UX, UI, and a shipped front end.",
-      "sources": [
-        {
-          "name": "Memorisely",
-          "url": "https://www.memorisely.com/blog/the-product-builder-emerges",
-          "asOf": "7 Nov 2026"
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/methodology",
+          "asOf": "30 Nov 2026"
         }
       ]
     },
     {
       "id": "read-ashney",
       "type": "reading",
-      "region": "europe",
+      "region": "market",
       "kicker": "Board",
       "title": "Product designer jobs in Europe",
-      "detail": "Ashney's weekly Europe issue: open roles, new-role pace, skills, remote share, and years of experience asked.",
+      "detail": "Ashney's weekly Europe issue: open roles, the 30-day pace, skills, remote share, and years asked.",
       "sources": [
         {
           "name": "Ashney",
@@ -926,9 +649,114 @@
       ]
     },
     {
+      "id": "read-de",
+      "type": "reading",
+      "region": "countries",
+      "kicker": "Country",
+      "title": "Germany",
+      "detail": "421 postings, 1 Sep to 29 Nov 2026. The weekly line moved from 37 to 35. Median advertised pay €64,500.",
+      "sources": [
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "read-fr",
+      "type": "reading",
+      "region": "countries",
+      "kicker": "Country",
+      "title": "France",
+      "detail": "418 postings, 24 Aug to 20 Nov 2026. The weekly line moved from 28 to 37. Consulting is 32% of the ads.",
+      "sources": [
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "read-es",
+      "type": "reading",
+      "region": "countries",
+      "kicker": "Country",
+      "title": "Spain",
+      "detail": "250 postings, 29 Aug to 24 Nov 2026. The weekly line moved from 30 to 14. Hybrid is 36%, the highest in this set.",
+      "sources": [
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "read-nl",
+      "type": "reading",
+      "region": "countries",
+      "kicker": "Country",
+      "title": "Netherlands",
+      "detail": "249 postings, 29 Aug to 26 Nov 2026. On-site is 78%. Fully remote is 4%.",
+      "sources": [
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "read-se",
+      "type": "reading",
+      "region": "countries",
+      "kicker": "Country",
+      "title": "Sweden",
+      "detail": "171 postings, 24 Aug to 20 Nov 2026. On-site is 78%. The page says 0% of postings disclose pay.",
+      "sources": [
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "read-pl",
+      "type": "reading",
+      "region": "countries",
+      "kicker": "Country",
+      "title": "Poland",
+      "detail": "166 postings, 3 Sep to 30 Nov 2026. Consulting is 37%. The page says 1% of postings disclose pay.",
+      "sources": [
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "read-it",
+      "type": "reading",
+      "region": "countries",
+      "kicker": "Country",
+      "title": "Italy",
+      "detail": "120 postings, 3 Sep to 29 Nov 2026. Entry level is 46% of the ads, against 59% mid-senior on the EU page.",
+      "sources": [
+        {
+          "name": "Get U Hired",
+          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
+          "asOf": "30 Nov 2026"
+        }
+      ]
+    },
+    {
       "id": "read-karriere",
       "type": "reading",
-      "region": "europe",
+      "region": "craft",
       "kicker": "Study",
       "title": "karriere.at AI-keyword study",
       "detail": "Austrian press release, in German. Graphic and design led every field for AI keywords in the first half of 2026.",
