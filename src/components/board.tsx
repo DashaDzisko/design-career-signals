@@ -53,7 +53,6 @@ function Arrow({ direction }: { direction?: "up" | "down" | "flat" }) {
 function Head({ card }: { card: Card }) {
   return (
     <>
-      <Plus />
       <p className="kicker">
         {card.kicker}
         {card.calculated ? <i className="calc">Calculated</i> : null}
@@ -122,18 +121,22 @@ function CardView({ card }: { card: Card }) {
     return (
       <a className="card card-reading" href={source.url} target="_blank" rel="noreferrer">
         <Plus />
-        <p className="kicker">{card.kicker}</p>
-        <h2>{card.title}</h2>
-        {card.detail ? <p className="detail">{card.detail}</p> : null}
-        <p className="sources source-static">
-          {source.name} · {source.asOf}
-        </p>
+        <div className="card-scroll">
+          <p className="kicker">{card.kicker}</p>
+          <h2>{card.title}</h2>
+          {card.detail ? <p className="detail">{card.detail}</p> : null}
+          <p className="sources source-static">
+            {source.name} · {source.asOf}
+          </p>
+        </div>
       </a>
     );
   }
 
   return (
     <article className={`card card-${card.type}`} id={card.id}>
+      <Plus />
+      <div className="card-scroll">
       <Head card={card} />
       {card.type === "metric" ? (
         <p className="figure">
@@ -199,6 +202,7 @@ function CardView({ card }: { card: Card }) {
       ) : null}
       {card.aside ? <p className="aside">{card.aside}</p> : null}
       {card.type === "bands" ? <Bands items={card.items} /> : null}
+      </div>
     </article>
   );
 }
