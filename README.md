@@ -4,6 +4,8 @@ A small static site for a designer in Lisbon. It reads early signals in the desi
 
 The page is a narrow grid of cards: open roles, skills, AI wording, seniority, remote and on-site, a Europe cut, and a Lisbon sample of live ads. Every figure links to the page it came from.
 
+Source: [github.com/DashaDzisko/design-career-signals](https://github.com/DashaDzisko/design-career-signals).
+
 ## Run it locally
 
 ```bash
@@ -83,8 +85,8 @@ Every card except `intro` needs at least one `sources` entry: `name`, `url` (htt
 The project is a Next.js static export (`output: "export"` in `next.config.ts`). Vercel builds it with no extra settings.
 
 1. Create a Vercel account at [vercel.com](https://vercel.com).
-2. Put this project on a Git host Vercel can import: GitHub, GitLab, or Bitbucket. This cloud project can be saved with the Create repo control, then connected, or pushed to a repository you already have.
-3. In Vercel, choose **Add New Project** and import that repository.
+2. The project is already on GitHub: [DashaDzisko/design-career-signals](https://github.com/DashaDzisko/design-career-signals).
+3. In Vercel, choose **Add New Project** and import `DashaDzisko/design-career-signals`. If the import list is empty, install the Vercel GitHub app and grant it that repository.
 4. Framework preset: **Next.js**. Root directory: the repository root. No environment variables.
 5. Deploy. The production branch is the branch you select, usually `main`.
 
@@ -103,7 +105,7 @@ The first `vercel` command links the folder to a Vercel project and uploads a pr
 ### What you need before Vercel can connect
 
 - A Vercel account, signed in as the owner.
-- The project on GitHub, GitLab, or Bitbucket if you want automatic deploys from git. Vercel does not import a Cursor cloud workspace by itself.
+- Access from that Vercel account to [DashaDzisko/design-career-signals](https://github.com/DashaDzisko/design-career-signals). The repository is public.
 - Nothing else. There is no database, no API key, and no build secret.
 
 ## Scripts
