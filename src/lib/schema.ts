@@ -13,7 +13,7 @@ import type {
   Tone,
 } from "./types";
 
-const REGIONS = new Set<Region>(["all", "wording", "titles", "place"]);
+const REGIONS = new Set<Region>(["all", "wording", "titles", "values", "place"]);
 const TONES = new Set<Tone>(["soft", "mid", "dark"]);
 const SAMPLE_TONES = new Set(["workflow", "product", "classic"]);
 const CARD_TYPES = new Set([

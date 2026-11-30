@@ -3,12 +3,13 @@
 import { useMemo, useState } from "react";
 import type { Card, SignalsFile } from "@/lib/types";
 
-type Filter = "all" | "wording" | "titles" | "place";
+type Filter = "all" | "wording" | "titles" | "values" | "place";
 
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
   { id: "wording", label: "Wording" },
   { id: "titles", label: "Titles" },
+  { id: "values", label: "Values" },
   { id: "place", label: "Place" },
 ];
 
@@ -167,7 +168,7 @@ function CardView({ card }: { card: Card }) {
           {card.items.map((item) => (
             <li key={item.label}>
               <span>{item.label}</span>
-              <b>{item.value}</b>
+              <b className={item.value.length > 14 ? "value-long" : undefined}>{item.value}</b>
             </li>
           ))}
         </ul>

@@ -1,4 +1,4 @@
-export type Region = "all" | "wording" | "titles" | "place";
+export type Region = "all" | "wording" | "titles" | "values" | "place";
 
 export type Source = {
   name: string;

@@ -44,7 +44,7 @@ npm run dev
 A weekly refresh is a new reading, not a paste from another board:
 
 1. Ask Grok to open a fresh set of live EU company career pages for product design, UX/UI, and design engineering.
-2. Code each ad with the same rules: tool, both, or neither; the title family; whether shipping code is required; city or remote list; any year floor and any euro range the ad prints.
+2. Code each ad with the same rules: tool, both, or neither; the title family; whether shipping code is required; city or remote list; any year floor and any euro range the ad prints; and the values the ad actually names (craft, trust, ownership, speed, judgment, the user, inclusion). Keep the same definitions. Put the new counts next to the 30 Nov 2026 baseline instead of replacing the memory of it.
 3. Replace the cards in `data/signals.json`. Keep each ad's address in `sources` so the check can confirm the page still exists. Set `meta.lastUpdated` to `YYYY-MM-DD` and `meta.lastUpdatedLabel` to the same day, written like `30 Nov 2026`.
 4. Drop any address that now 404s, and drop that ad from the counts.
 5. Run the two checks above and look at the page.
@@ -52,7 +52,7 @@ A weekly refresh is a new reading, not a paste from another board:
 
 ### What a card can be
 
-`region` is `wording`, `titles`, `place`, or `all`. The filters on the page use it. `all` stays visible on every filter.
+`region` is `wording`, `titles`, `values`, `place`, or `all`. The filters on the page use it. `all` stays visible on every filter.
 
 | `type` | Use it for | Extra fields |
 | --- | --- | --- |

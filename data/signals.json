@@ -4,7 +4,7 @@
     "lastUpdated": "2026-11-30",
     "lastUpdatedLabel": "30 Nov 2026",
     "place": "European Union",
-    "description": "A Grok reading of 16 live EU design ads. How the work is described, not a count of open roles."
+    "description": "A Grok reading of 16 live EU design ads: the wording, the titles, and the values companies name."
   },
   "cards": [
     {
@@ -13,7 +13,7 @@
       "region": "all",
       "kicker": "Reading",
       "title": "How EU design ads are written.",
-      "detail": "Grok opened 16 company career pages on 30 Nov 2026. The question is the sentence in the ad: AI as a tool, AI as the product, a new title, or a city.",
+      "detail": "Grok opened 16 company career pages on 30 Nov 2026. The question is the sentence in the ad: AI as a tool, AI as the product, a new title, a city, and which values the company bothers to name.",
       "aside": "This is that sample. It is not a census of open roles.",
       "sources": []
     },
@@ -321,13 +321,133 @@
       ]
     },
     {
+      "id": "value-bars",
+      "type": "bars",
+      "region": "values",
+      "kicker": "Values",
+      "title": "What the sixteen name",
+      "detail": "An ad can carry several. Craft is still the word that shows up most. Speed and judgment are the words written in beside it.",
+      "aside": "This is the 30 Nov 2026 baseline. There is no earlier column in the file, so nothing here is a rise or a fall yet.",
+      "items": [
+        { "label": "Craft", "value": 15, "display": "15" },
+        { "label": "The user", "value": 9, "display": "9" },
+        { "label": "Inclusion", "value": 9, "display": "9" },
+        { "label": "Speed", "value": 8, "display": "8" },
+        { "label": "Ownership", "value": 7, "display": "7" },
+        { "label": "Trust", "value": 7, "display": "7" },
+        { "label": "Judgment", "value": 7, "display": "7" }
+      ],
+      "sources": [
+        { "name": "Wayflyer", "url": "https://jobs.ashbyhq.com/wayflyer/8379c33a-f708-4965-9acc-f63f10218d25", "asOf": "30 Nov 2026" },
+        { "name": "Qonto", "url": "https://jobs.ashbyhq.com/qonto/d72dafb3-8f5b-4748-908f-5ef806af7b0c", "asOf": "30 Nov 2026" },
+        { "name": "Pennylane", "url": "https://jobs.ashbyhq.com/pennylane/d0918e54-49c5-42be-9e97-66b1186a4b66", "asOf": "30 Nov 2026" }
+      ]
+    },
+    {
+      "id": "value-shift",
+      "type": "pair",
+      "region": "values",
+      "kicker": "Values",
+      "title": "Craft stays. A second sentence arrives.",
+      "detail": "Fifteen ads still name craft, quality, taste, or a standard of detail. Twelve also name speed, or they tell the designer that the person still answers for the work.",
+      "left": {
+        "value": "15",
+        "label": "Still name craft",
+        "note": "Capgemini is the one that does not. It names AI tools instead."
+      },
+      "right": {
+        "value": "12",
+        "label": "Add speed or judgment",
+        "note": "Four do not: Pennylane, Reedsy, GetYourGuide, Capgemini."
+      },
+      "sources": [
+        { "name": "Capgemini", "url": "https://careers.capgemini.com/job/Gda%C5%84sk-Senior-UXUI-Designer/1455238033/", "asOf": "30 Nov 2026" },
+        { "name": "Pennylane", "url": "https://jobs.ashbyhq.com/pennylane/d0918e54-49c5-42be-9e97-66b1186a4b66", "asOf": "30 Nov 2026" },
+        { "name": "Reedsy", "url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937", "asOf": "30 Nov 2026" },
+        { "name": "GetYourGuide", "url": "https://jobs.ashbyhq.com/GetYourGuide/701ca8e8-8482-43bd-8044-008d0caad8af", "asOf": "30 Nov 2026" }
+      ]
+    },
+    {
+      "id": "value-lines",
+      "type": "quotes",
+      "region": "values",
+      "kicker": "Values",
+      "title": "The old word, and the new one",
+      "detail": "The shift is inside a single paragraph. Quality is not deleted. It is given a partner.",
+      "quotes": [
+        {
+          "text": "Speed and quality go together. We ship early, learn from real use and keep improving.",
+          "role": "Senior Product Designer",
+          "org": "Wayflyer"
+        },
+        {
+          "text": "Use AI, with judgment: bring AI into framing, research and prototyping, and keep quality, compliance and craft intact.",
+          "role": "Product Designer",
+          "org": "Qonto"
+        },
+        {
+          "text": "You use AI coding tools every day, and you still check every pixel yourself.",
+          "role": "Design Engineer",
+          "org": "Neko Health"
+        },
+        {
+          "text": "Autonomy, trust and transparency are the key values upon which our culture is built.",
+          "role": "Product Designer",
+          "org": "Pennylane"
+        },
+        {
+          "text": "Win the user. The user is the ultimate judge of our work.",
+          "role": "Senior/Staff Product Designer",
+          "org": "Gigs"
+        }
+      ],
+      "sources": [
+        { "name": "Wayflyer", "url": "https://jobs.ashbyhq.com/wayflyer/8379c33a-f708-4965-9acc-f63f10218d25", "asOf": "30 Nov 2026" },
+        { "name": "Qonto", "url": "https://jobs.ashbyhq.com/qonto/d72dafb3-8f5b-4748-908f-5ef806af7b0c", "asOf": "30 Nov 2026" },
+        { "name": "Neko Health", "url": "https://jobs.ashbyhq.com/neko-health/bc21b16d-34d1-4b25-9ab3-7d4317d2d9db", "asOf": "30 Nov 2026" },
+        { "name": "Pennylane", "url": "https://jobs.ashbyhq.com/pennylane/d0918e54-49c5-42be-9e97-66b1186a4b66", "asOf": "30 Nov 2026" },
+        { "name": "Gigs", "url": "https://jobs.ashbyhq.com/gigs/897811ff-debc-4787-8010-a35f09da2f3c", "asOf": "30 Nov 2026" }
+      ]
+    },
+    {
+      "id": "value-list",
+      "type": "list",
+      "region": "values",
+      "kicker": "Values",
+      "title": "What each company says",
+      "detail": "Only the words that passed the rule. A legal equal-opportunity line does not count as inclusion.",
+      "items": [
+        { "label": "Raisin", "value": "Craft, trust, judgment, user, inclusion" },
+        { "label": "Proton", "value": "Craft, trust, ownership, judgment, user, inclusion" },
+        { "label": "Qonto", "value": "Craft, trust, ownership, judgment, user, inclusion" },
+        { "label": "n8n", "value": "Craft, ownership, speed, user, inclusion" },
+        { "label": "Ashby", "value": "Craft, ownership, speed, judgment, inclusion" },
+        { "label": "Wayflyer", "value": "Craft, trust, speed, user" },
+        { "label": "Legora", "value": "Craft, ownership, speed, judgment" },
+        { "label": "Neko Health", "value": "Craft, trust, speed, judgment, user" },
+        { "label": "Bolt", "value": "Craft, judgment, user, inclusion" },
+        { "label": "Pennylane", "value": "Craft, trust, ownership, inclusion" },
+        { "label": "Trading212", "value": "Craft, ownership, speed" },
+        { "label": "Polarsteps", "value": "Craft, speed, inclusion" },
+        { "label": "Gigs", "value": "Craft, speed, user" },
+        { "label": "GetYourGuide", "value": "Craft, trust, user" },
+        { "label": "Reedsy", "value": "Craft" },
+        { "label": "Capgemini", "value": "Inclusion" }
+      ],
+      "sources": [
+        { "name": "Raisin", "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101", "asOf": "30 Nov 2026" },
+        { "name": "Gigs", "url": "https://jobs.ashbyhq.com/gigs/897811ff-debc-4787-8010-a35f09da2f3c", "asOf": "30 Nov 2026" },
+        { "name": "Bolt", "url": "https://jobs.ashbyhq.com/bolt.eu-2/6b9af0d9-d5a7-4b97-a95b-e15a8f57253d", "asOf": "30 Nov 2026" }
+      ]
+    },
+    {
       "id": "method",
       "type": "note",
       "region": "all",
       "kicker": "Method",
       "title": "How an ad got into the sixteen",
       "detail": "On 30 Nov 2026 Grok searched company career pages for product designer, UX/UI designer, and design engineer roles listing an EU country, then opened the page. A closed page was dropped. A US-only page was dropped. The set follows what those searches returned. It is not a random draw of EU design hiring, and it is not a count of how many ads exist.",
-      "aside": "Capgemini’s Poland ad was posted 6 Nov 2026. The other fifteen were open when opened. Addresses of the sixteen sit in data/signals.json for the next reading. They are not the page.",
+      "aside": "A value counts only when the ad names it. Craft is the words craft, quality, taste, or a standard of detail. Trust is trust, privacy, or trustworthy. Ownership is ownership or autonomy. Speed is speed, velocity, or ship fast. Judgment is a sentence that the person, not the tool, answers for the work. The user counts when the ad takes a side, not when it only lists user research as a task. Inclusion counts outside the legal equal-opportunity footer. Capgemini’s Poland ad was posted 6 Nov 2026.",
       "sources": [
         { "name": "Capgemini", "url": "https://careers.capgemini.com/job/Gda%C5%84sk-Senior-UXUI-Designer/1455238033/", "asOf": "6 Nov 2026" }
       ]
