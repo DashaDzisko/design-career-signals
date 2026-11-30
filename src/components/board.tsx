@@ -1,16 +1,15 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import type { Card, SignalsFile, Source } from "@/lib/types";
+import type { Card, SignalsFile } from "@/lib/types";
 
-type Filter = "all" | "market" | "countries" | "craft" | "reading";
+type Filter = "all" | "wording" | "titles" | "place";
 
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
-  { id: "market", label: "Market" },
-  { id: "countries", label: "Countries" },
-  { id: "craft", label: "Craft" },
-  { id: "reading", label: "Reading" },
+  { id: "wording", label: "Wording" },
+  { id: "titles", label: "Titles" },
+  { id: "place", label: "Place" },
 ];
 
 const TONE_LABEL = {
@@ -21,8 +20,6 @@ const TONE_LABEL = {
 
 function visible(card: Card, filter: Filter) {
   if (filter === "all") return true;
-  if (filter === "reading") return card.type === "intro" || card.type === "reading";
-  if (card.type === "reading") return card.region === filter;
   return card.region === filter || card.region === "all";
 }
 
@@ -50,23 +47,6 @@ function Arrow({ direction }: { direction?: "up" | "down" | "flat" }) {
         </>
       )}
     </svg>
-  );
-}
-
-function Sources({ sources }: { sources: Source[] }) {
-  if (sources.length === 0) return null;
-  return (
-    <p className="sources">
-      {sources.map((source, index) => (
-        <span key={`${source.name}-${source.url}`}>
-          {index > 0 ? <span className="sep"> / </span> : null}
-          <a href={source.url} target="_blank" rel="noreferrer">
-            {source.name}
-            <span> · {source.asOf}</span>
-          </a>
-        </span>
-      ))}
-    </p>
   );
 }
 
@@ -218,7 +198,6 @@ function CardView({ card }: { card: Card }) {
         </ul>
       ) : null}
       {card.aside ? <p className="aside">{card.aside}</p> : null}
-      <Sources sources={card.sources} />
       {card.type === "bands" ? <Bands items={card.items} /> : null}
     </article>
   );
@@ -230,8 +209,6 @@ export function Board({ data }: { data: SignalsFile }) {
     () => data.cards.filter((card) => visible(card, filter)),
     [data.cards, filter],
   );
-  const firstReading = cards.findIndex((card) => card.type === "reading");
-
   return (
     <div className="page">
       <header className="top">
@@ -255,21 +232,18 @@ export function Board({ data }: { data: SignalsFile }) {
         Showing the {filter} view, {cards.length} cards.
       </p>
       <div className="board">
-        {cards.map((card, index) => (
+        {cards.map((card) => (
           <div key={card.id} className="slot">
-            {index === firstReading && firstReading > 0 ? (
-              <p className="divider">Reading</p>
-            ) : null}
             <CardView card={card} />
           </div>
         ))}
       </div>
       <footer className="colophon">
         <p>
-          Last updated {data.meta.lastUpdatedLabel}. Edit{" "}
-          <span className="path">data/signals.json</span> to refresh the board.
-          Every figure is copied from its linked source. Get U Hired counts
-          European Union postings. Ashney&apos;s Europe page is a separate count.
+          Last updated {data.meta.lastUpdatedLabel}. Grok read 16 company
+          career pages that day. The counts are that sample. Edit{" "}
+          <span className="path">data/signals.json</span> when the next reading
+          replaces it.
         </p>
       </footer>
     </div>

@@ -13,7 +13,7 @@ import type {
   Tone,
 } from "./types";
 
-const REGIONS = new Set<Region>(["all", "market", "countries", "craft"]);
+const REGIONS = new Set<Region>(["all", "wording", "titles", "place"]);
 const TONES = new Set<Tone>(["soft", "mid", "dark"]);
 const SAMPLE_TONES = new Set(["workflow", "product", "classic"]);
 const CARD_TYPES = new Set([
@@ -247,8 +247,6 @@ export function parseSignals(value: unknown): SignalsFile {
     if (ids.has(item.id)) fail(item.id, "duplicate id");
     ids.add(item.id);
   }
-  const readings = cards.filter((item) => item.type === "reading");
-  if (readings.length === 0) fail("cards", "include at least one reading");
   return {
     meta: {
       name: stringField(value.meta, "name", "meta"),

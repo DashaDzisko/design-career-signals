@@ -4,572 +4,320 @@
     "lastUpdated": "2026-11-30",
     "lastUpdatedLabel": "30 Nov 2026",
     "place": "European Union",
-    "description": "The state of design hiring in the European Union, read from public postings. Every figure links to its source."
+    "description": "A Grok reading of 16 live EU design ads. How the work is described, not a count of open roles."
   },
   "cards": [
     {
       "id": "intro",
       "type": "intro",
       "region": "all",
-      "kicker": "Index",
-      "title": "The state of design hiring in the EU.",
-      "detail": "How many product, UI, and UX ads are posted, which countries carry them, what the ads ask for, and how often they mention AI.",
-      "aside": "Two boards, kept apart. Get U Hired counts postings across the 27 member states. Ashney publishes a separate Europe page of open product designer roles.",
+      "kicker": "Reading",
+      "title": "How EU design ads are written.",
+      "detail": "Grok opened 16 company career pages on 30 Nov 2026. The question is the sentence in the ad: AI as a tool, AI as the product, a new title, or a city.",
+      "aside": "This is that sample. It is not a census of open roles.",
       "sources": []
     },
     {
-      "id": "eu-flow",
+      "id": "sample-size",
       "type": "metric",
-      "region": "market",
-      "kicker": "Market",
-      "title": "Product, UI, and UX postings in the EU",
-      "value": "2,476",
-      "detail": "Unique postings over 89 days, 31 Aug to 28 Nov 2026, across 27 countries. About 190 a week. The weekly line moved from 194 to 215.",
-      "aside": "Five weeks on that chart are estimates. The collector was down, and those weeks repeat the last healthy week.",
+      "region": "all",
+      "kicker": "Sample",
+      "title": "Career pages opened",
+      "value": "16",
+      "detail": "Product designer, UX/UI, and design engineer ads that list at least one EU country. Closed pages and US-only ads were left out.",
+      "aside": "Several of the 16 also list London, Switzerland, or Belgrade. One is a consultancy. The rest are product companies on their own boards.",
       "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        }
+        { "name": "Raisin", "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101", "asOf": "30 Nov 2026" },
+        { "name": "n8n", "url": "https://jobs.ashbyhq.com/n8n/fe05c209-8069-4a88-aeba-8da23488cd30", "asOf": "30 Nov 2026" },
+        { "name": "Wayflyer", "url": "https://jobs.ashbyhq.com/wayflyer/8379c33a-f708-4965-9acc-f63f10218d25", "asOf": "30 Nov 2026" },
+        { "name": "Proton", "url": "https://job-boards.greenhouse.io/proton/jobs/4908174101", "asOf": "30 Nov 2026" },
+        { "name": "Pennylane", "url": "https://jobs.ashbyhq.com/pennylane/d0918e54-49c5-42be-9e97-66b1186a4b66", "asOf": "30 Nov 2026" },
+        { "name": "Trading212", "url": "https://jobs.ashbyhq.com/trading212/3067c105-cd91-4d2d-85e7-9a5fff4f62f0", "asOf": "30 Nov 2026" },
+        { "name": "Capgemini", "url": "https://careers.capgemini.com/job/Gda%C5%84sk-Senior-UXUI-Designer/1455238033/", "asOf": "30 Nov 2026" },
+        { "name": "Reedsy", "url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937", "asOf": "30 Nov 2026" },
+        { "name": "Ashby", "url": "https://jobs.ashbyhq.com/ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06", "asOf": "30 Nov 2026" },
+        { "name": "Legora", "url": "https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d", "asOf": "30 Nov 2026" },
+        { "name": "Neko Health", "url": "https://jobs.ashbyhq.com/neko-health/bc21b16d-34d1-4b25-9ab3-7d4317d2d9db", "asOf": "30 Nov 2026" },
+        { "name": "Qonto", "url": "https://jobs.ashbyhq.com/qonto/d72dafb3-8f5b-4748-908f-5ef806af7b0c", "asOf": "30 Nov 2026" },
+        { "name": "Polarsteps", "url": "https://jobs.ashbyhq.com/polarsteps/b939ef6f-0266-4710-8c38-26c784578b3d", "asOf": "30 Nov 2026" },
+        { "name": "Gigs", "url": "https://jobs.ashbyhq.com/gigs/897811ff-debc-4787-8010-a35f09da2f3c", "asOf": "30 Nov 2026" },
+        { "name": "GetYourGuide", "url": "https://jobs.ashbyhq.com/GetYourGuide/701ca8e8-8482-43bd-8044-008d0caad8af", "asOf": "30 Nov 2026" },
+        { "name": "Bolt", "url": "https://jobs.ashbyhq.com/bolt.eu-2/6b9af0d9-d5a7-4b97-a95b-e15a8f57253d", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "new-roles",
-      "type": "metric",
-      "region": "market",
-      "kicker": "Market",
-      "title": "New product designer roles, 30 days",
-      "value": "−20%",
-      "direction": "down",
-      "detail": "Ashney's Europe page. 263 new roles in the last 30 days, against 329 in the 30 days before, at the same companies. The week of 16 Nov was the quietest of eight.",
-      "aside": "This is the pace of new posts, not the EU flow above. The stock of open roles on the same page was 709, up 2% since 19 Nov.",
-      "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "quiet-week",
+      "id": "ai-split",
       "type": "bands",
-      "region": "market",
-      "kicker": "Market",
-      "title": "New roles in two weeks",
-      "detail": "Ashney, Europe. The week of 16 Nov was 53% below the week of 26 Oct.",
+      "region": "wording",
+      "kicker": "Wording",
+      "title": "What the ad does with AI",
+      "detail": "Each ad is one of three. Tool means the designer is told to use AI in their own work. Both means that, and they are also told to design how AI behaves in the product.",
+      "aside": "None of the 16 ask someone to design AI features without also asking them to use AI in the craft.",
       "items": [
-        { "label": "Week of 26 Oct", "value": 89, "display": "89", "tone": "soft" },
-        { "label": "Week of 16 Nov", "value": 42, "display": "42", "tone": "dark" }
+        { "label": "Neither", "value": 6, "display": "6", "tone": "soft" },
+        { "label": "Tool in the work", "value": 7, "display": "7", "tone": "mid" },
+        { "label": "Tool and product", "value": 3, "display": "3", "tone": "dark" }
       ],
       "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
+        { "name": "Sample of 16", "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "two-counts",
-      "type": "pair",
-      "region": "market",
-      "kicker": "Scope",
-      "title": "A flow, and a stock",
-      "detail": "One number is postings over three months inside the European Union. The other is roles still open on one Europe report. They are not two measurements of the same pile.",
-      "left": {
-        "value": "2,476",
-        "label": "EU postings, 89 days",
-        "note": "Get U Hired. Product design, UI, and UX. 31 Aug to 28 Nov 2026."
-      },
-      "right": {
-        "value": "709",
-        "label": "Open roles, Ashney Europe",
-        "note": "519 companies, 25 Nov 2026. Product designer roles still open."
-      },
-      "sources": [
+      "id": "lines",
+      "type": "quotes",
+      "region": "wording",
+      "kicker": "Wording",
+      "title": "The sentence, not the keyword",
+      "detail": "Four ways the same idea is written. A keyword count would file all four as one AI mention.",
+      "quotes": [
         {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
+          "text": "Use generative and agentic tools to turn bold concepts into something people can try and share feedback on.",
+          "role": "Senior Product Designer",
+          "org": "Raisin, Berlin"
         },
         {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
+          "text": "Use AI, with judgment: bring AI into framing, research and prototyping, and keep quality, compliance and craft intact.",
+          "role": "Product Designer",
+          "org": "Qonto, Paris and other EU cities"
+        },
+        {
+          "text": "At Bolt, using AI daily is a baseline expectation for everyone. If there’s a faster, smarter way to do your work, we expect you to find it. You’re still responsible for the output, so the standard stays high when using AI tools.",
+          "role": "Staff Product Designer",
+          "org": "Bolt, Berlin"
+        },
+        {
+          "text": "Help define how AI shows up in Mail and Calendar: clear about what it’s doing, easy to undo and private by default.",
+          "role": "Senior Product Designer",
+          "org": "Proton, Paris"
         }
-      ]
-    },
-    {
-      "id": "seniority",
-      "type": "bands",
-      "region": "market",
-      "kicker": "Seniority",
-      "title": "Who the EU ads are aimed at",
-      "detail": "Get U Hired, the same 2,476 postings. Mid-senior is the large slice.",
-      "aside": "Also on that page: internship 7%, executive 1%, director 1%.",
-      "items": [
-        { "label": "Entry", "value": 18, "display": "18%", "tone": "soft" },
-        { "label": "Associate", "value": 14, "display": "14%", "tone": "mid" },
-        { "label": "Mid-senior", "value": 59, "display": "59%", "tone": "dark" }
       ],
       "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        }
+        { "name": "Raisin", "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101", "asOf": "30 Nov 2026" },
+        { "name": "Qonto", "url": "https://jobs.ashbyhq.com/qonto/d72dafb3-8f5b-4748-908f-5ef806af7b0c", "asOf": "30 Nov 2026" },
+        { "name": "Bolt", "url": "https://jobs.ashbyhq.com/bolt.eu-2/6b9af0d9-d5a7-4b97-a95b-e15a8f57253d", "asOf": "30 Nov 2026" },
+        { "name": "Proton", "url": "https://job-boards.greenhouse.io/proton/jobs/4908174101", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "workplace",
-      "type": "bands",
-      "region": "market",
-      "kicker": "Workplace",
-      "title": "Where the EU ads say the work sits",
-      "detail": "Get U Hired. On-site is 63%. Fully remote and hybrid are 18% each. The page calls the flexible share 37%.",
-      "aside": "63, 18, and 18 add to 99. That is the page's rounding.",
-      "items": [
-        { "label": "Remote", "value": 18, "display": "18%", "tone": "soft" },
-        { "label": "Hybrid", "value": 18, "display": "18%", "tone": "mid" },
-        { "label": "On-site", "value": 63, "display": "63%", "tone": "dark" }
-      ],
+      "id": "both",
+      "type": "note",
+      "region": "wording",
+      "kicker": "Wording",
+      "title": "Three ads want both",
+      "detail": "Raisin wants generative tools in the prototype and a portfolio of AI features. n8n wants designers exploring AI tools, and the work itself is AI workflows and agents. Proton wants AI through the design process, and a say in how AI appears in Mail and Calendar.",
+      "aside": "Wayflyer, Capgemini, Qonto, GetYourGuide, and Bolt ask for the tool and stop there. Designing an AI product is a bonus at Wayflyer, not the job.",
       "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        }
+        { "name": "Raisin", "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101", "asOf": "30 Nov 2026" },
+        { "name": "n8n", "url": "https://jobs.ashbyhq.com/n8n/fe05c209-8069-4a88-aeba-8da23488cd30", "asOf": "30 Nov 2026" },
+        { "name": "Proton", "url": "https://job-boards.greenhouse.io/proton/jobs/4908174101", "asOf": "30 Nov 2026" },
+        { "name": "Wayflyer", "url": "https://jobs.ashbyhq.com/wayflyer/8379c33a-f708-4965-9acc-f63f10218d25", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "remote-pair",
-      "type": "pair",
-      "region": "market",
-      "kicker": "Workplace",
-      "title": "Remote, on two boards",
-      "detail": "Ashney counts open product designer roles that say remote. Get U Hired splits the EU flow into fully remote and hybrid.",
-      "left": {
-        "value": "14%",
-        "label": "Remote, Ashney Europe",
-        "note": "Open roles, 25 Nov 2026. Up 2 points from the previous weekly issue."
-      },
-      "right": {
-        "value": "18%",
-        "label": "Fully remote, EU flow",
-        "note": "Plus 18% hybrid. Get U Hired, 31 Aug to 28 Nov 2026."
-      },
-      "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        },
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "pay",
-      "type": "metric",
-      "region": "market",
-      "kicker": "Pay",
-      "title": "Median advertised pay in the EU",
-      "value": "€56,000",
-      "detail": "Get U Hired, from 355 product, UI, and UX postings that stated a range, 30 Nov 2025 to 30 Nov 2026. A quarter of those ranges sit above €73,287. One in ten sits above €90,000.",
-      "aside": "The page converts published ranges into euro from US dollars, and updates the conversion daily. A stated range is not a salary paid. The 89-day summary on the same page says 7% of postings disclose pay. That is a different window from the 355.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "pay-pair",
-      "type": "pair",
-      "region": "market",
-      "kicker": "Pay",
-      "title": "Germany and France, advertised",
-      "detail": "Median of the ranges each country page could read, over the year to 30 Nov 2026. Same conversion from US dollars.",
-      "left": {
-        "value": "€64,500",
-        "label": "Germany",
-        "note": "64 postings with a range. Upper quartile €80,000."
-      },
-      "right": {
-        "value": "€48,750",
-        "label": "France",
-        "note": "80 postings with a range. Upper quartile €57,750."
-      },
-      "sources": [
-        {
-          "name": "Get U Hired, Germany",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Get U Hired, France",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "countries",
-      "type": "bars",
-      "region": "countries",
-      "kicker": "Countries",
-      "title": "Postings by member state",
-      "detail": "Each bar is that country's own Get U Hired page, read on 30 Nov 2026. Germany and France are also the two markets named on the EU page.",
-      "aside": "Windows are 87 to 89 days and do not start on the same Monday. Spain is 29 Aug to 24 Nov. Italy is 3 Sep to 29 Nov. Do not add the bars into the 2,476.",
-      "items": [
-        { "label": "Germany", "value": 421, "display": "421" },
-        { "label": "France", "value": 418, "display": "418" },
-        { "label": "Spain", "value": 250, "display": "250" },
-        { "label": "Netherlands", "value": 249, "display": "249" },
-        { "label": "Sweden", "value": 171, "display": "171" },
-        { "label": "Poland", "value": 166, "display": "166" },
-        { "label": "Italy", "value": 120, "display": "120" }
-      ],
-      "sources": [
-        {
-          "name": "Germany",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
-          "asOf": "1 Sep–29 Nov"
-        },
-        {
-          "name": "France",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
-          "asOf": "24 Aug–20 Nov"
-        },
-        {
-          "name": "Spain",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
-          "asOf": "29 Aug–24 Nov"
-        },
-        {
-          "name": "Netherlands",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
-          "asOf": "29 Aug–26 Nov"
-        },
-        {
-          "name": "Sweden",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
-          "asOf": "24 Aug–20 Nov"
-        },
-        {
-          "name": "Poland",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
-          "asOf": "3 Sep–30 Nov"
-        },
-        {
-          "name": "Italy",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
-          "asOf": "3 Sep–29 Nov"
-        }
-      ]
-    },
-    {
-      "id": "pace",
+      "id": "sixteen",
       "type": "list",
-      "region": "countries",
-      "kicker": "Countries",
-      "title": "Weekly pace, start of the window to the end",
-      "detail": "Get U Hired's own reading of each chart. The EU line rose. Spain's fell the most of this set.",
-      "aside": "Five weeks on each of these charts are estimates, carried forward while the collector was down.",
+      "region": "wording",
+      "kicker": "Wording",
+      "title": "The sixteen, coded",
+      "detail": "Tool, both, or neither. The code follows the rule on the first card of this view.",
       "items": [
-        { "label": "European Union", "value": "194 → 215" },
-        { "label": "France", "value": "28 → 37" },
-        { "label": "Netherlands", "value": "16 → 26" },
-        { "label": "Sweden", "value": "17 → 20" },
-        { "label": "Poland", "value": "8 → 14" },
-        { "label": "Germany", "value": "37 → 35" },
-        { "label": "Italy", "value": "12 → 8" },
-        { "label": "Spain", "value": "30 → 14" }
+        { "label": "Raisin, Berlin", "value": "Both" },
+        { "label": "n8n, remote", "value": "Both" },
+        { "label": "Proton, Paris", "value": "Both" },
+        { "label": "Wayflyer, remote Europe", "value": "Tool" },
+        { "label": "Capgemini, Poland", "value": "Tool" },
+        { "label": "Qonto, Paris and other cities", "value": "Tool" },
+        { "label": "GetYourGuide, Berlin", "value": "Tool" },
+        { "label": "Bolt, Berlin", "value": "Tool" },
+        { "label": "Legora, Stockholm", "value": "Tool" },
+        { "label": "Neko Health, Stockholm", "value": "Tool" },
+        { "label": "Pennylane, Paris and remote", "value": "Neither" },
+        { "label": "Trading212, Berlin", "value": "Neither" },
+        { "label": "Reedsy, remote", "value": "Neither" },
+        { "label": "Polarsteps, Amsterdam", "value": "Neither" },
+        { "label": "Gigs, Amsterdam", "value": "Neither" },
+        { "label": "Ashby, remote", "value": "Neither" }
       ],
       "sources": [
-        {
-          "name": "Get U Hired, EU",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Germany",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "France",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Spain",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Netherlands",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Sweden",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Poland",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Italy",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
-          "asOf": "30 Nov 2026"
-        }
+        { "name": "Sample of 16", "url": "https://jobs.ashbyhq.com/qonto/d72dafb3-8f5b-4748-908f-5ef806af7b0c", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "onsite",
+      "id": "titles",
       "type": "bars",
-      "region": "countries",
-      "kicker": "Workplace",
-      "title": "Share of ads that say on-site",
-      "detail": "Get U Hired country pages. The Netherlands and Sweden are the most on-site in this set. Spain is the least.",
+      "region": "titles",
+      "kicker": "Titles",
+      "title": "What the title still says",
+      "detail": "Twelve are a product designer title, including senior and staff. Three are design engineer. One is UX/UI.",
+      "aside": "Reedsy’s title is Senior Product Designer. The body then calls the work UX/UI and asks for some front-end. It is counted with the product designer titles.",
       "items": [
-        { "label": "Netherlands", "value": 78, "display": "78%" },
-        { "label": "Sweden", "value": 78, "display": "78%" },
-        { "label": "Poland", "value": 73, "display": "73%" },
-        { "label": "France", "value": 67, "display": "67%" },
-        { "label": "Italy", "value": 57, "display": "57%" },
-        { "label": "Germany", "value": 54, "display": "54%" },
-        { "label": "Spain", "value": 44, "display": "44%" }
+        { "label": "Product designer", "value": 12, "display": "12" },
+        { "label": "Design engineer", "value": 3, "display": "3" },
+        { "label": "UX/UI", "value": 1, "display": "1" }
       ],
       "sources": [
-        {
-          "name": "Netherlands",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Sweden",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Poland",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "France",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Italy",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Germany",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Spain",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
-          "asOf": "30 Nov 2026"
-        }
+        { "name": "Reedsy", "url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937", "asOf": "30 Nov 2026" },
+        { "name": "Ashby", "url": "https://jobs.ashbyhq.com/ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06", "asOf": "30 Nov 2026" },
+        { "name": "Capgemini", "url": "https://careers.capgemini.com/job/Gda%C5%84sk-Senior-UXUI-Designer/1455238033/", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "italy-level",
-      "type": "pair",
-      "region": "countries",
-      "kicker": "Seniority",
-      "title": "Italy does not match the EU mix",
-      "detail": "On the EU page, mid-senior is the largest slice. On the Italy page, entry level is.",
-      "left": {
-        "value": "46%",
-        "label": "Entry level, Italy",
-        "note": "120 postings, 3 Sep to 29 Nov 2026. Mid-senior there is 29%."
-      },
-      "right": {
-        "value": "59%",
-        "label": "Mid-senior, EU",
-        "note": "2,476 postings, 31 Aug to 28 Nov 2026. Entry level is 18%."
-      },
-      "sources": [
+      "id": "vibe",
+      "type": "quotes",
+      "region": "titles",
+      "kicker": "Titles",
+      "title": "Design engineer is not one sentence",
+      "detail": "All three design engineer ads require shipping code. They do not describe that code the same way.",
+      "quotes": [
         {
-          "name": "Get U Hired, Italy",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
-          "asOf": "30 Nov 2026"
+          "text": "Design Engineer at Ashby isn’t just a Frontend Engineer with new branding, nor is it a Designer vibe coding prototypes.",
+          "role": "Design Engineer, EU",
+          "org": "Ashby"
         },
         {
-          "name": "Get U Hired, EU",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
+          "text": "Use coding agents daily and stay accountable for every line that ships.",
+          "role": "Staff Design Engineer",
+          "org": "Legora, Stockholm"
+        },
+        {
+          "text": "You use AI coding tools every day, and you still check every pixel yourself.",
+          "role": "Design Engineer",
+          "org": "Neko Health, Stockholm"
         }
-      ]
-    },
-    {
-      "id": "sectors",
-      "type": "list",
-      "region": "countries",
-      "kicker": "Employers",
-      "title": "Largest sector on each country page",
-      "detail": "Share of that country's product, UI, and UX postings. Consulting leads four of these seven. Germany and the Netherlands lead with online services.",
-      "items": [
-        { "label": "Italy, consulting", "value": "39%" },
-        { "label": "Spain, consulting", "value": "38%" },
-        { "label": "Poland, consulting", "value": "37%" },
-        { "label": "France, consulting", "value": "32%" },
-        { "label": "Germany, online services", "value": "27%" },
-        { "label": "Sweden, consulting", "value": "21%" },
-        { "label": "Netherlands, online services", "value": "18%" }
       ],
       "sources": [
-        {
-          "name": "Italy",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
-          "asOf": "47 of 120"
-        },
-        {
-          "name": "Spain",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
-          "asOf": "95 of 250"
-        },
-        {
-          "name": "Poland",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
-          "asOf": "61 of 166"
-        },
-        {
-          "name": "France",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
-          "asOf": "134 of 418"
-        },
-        {
-          "name": "Germany",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
-          "asOf": "112 of 421"
-        },
-        {
-          "name": "Sweden",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
-          "asOf": "36 of 171"
-        },
-        {
-          "name": "Netherlands",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
-          "asOf": "45 of 249"
-        }
+        { "name": "Ashby", "url": "https://jobs.ashbyhq.com/ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06", "asOf": "30 Nov 2026" },
+        { "name": "Legora", "url": "https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d", "asOf": "30 Nov 2026" },
+        { "name": "Neko Health", "url": "https://jobs.ashbyhq.com/neko-health/bc21b16d-34d1-4b25-9ab3-7d4317d2d9db", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "figma",
+      "id": "code",
       "type": "metric",
-      "region": "craft",
-      "kicker": "Craft",
-      "title": "EU postings that name Figma",
-      "value": "1,630",
-      "detail": "Of the 2,476 product, UI, and UX postings. CSS is next, in 284. The page names HTML in the same opening sentence and does not print a count for it.",
+      "region": "titles",
+      "kicker": "Titles",
+      "title": "Ads that require shipping code",
+      "value": "4",
+      "detail": "Ashby, Legora, and Neko Health, all design engineer titles, plus Reedsy, whose product designer ad asks you to implement some of the front end.",
+      "aside": "Raisin is a fifth ask, narrower: reviewed code through agentic tools, for the small things. n8n says front-end or vibe-coding helps and is not required.",
       "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "ashney-skills",
-      "type": "bars",
-      "region": "craft",
-      "kicker": "Craft",
-      "title": "Tools named in open European roles",
-      "detail": "Ashney, ask rate among 688 product designer postings read in full. AI and machine learning is second, ahead of the Adobe tools.",
-      "aside": "Ways of working, kept separate on that page: Agile 9%, Jira 3%. Industries named: SaaS 7%, gaming 5%, e-commerce 4%.",
-      "items": [
-        { "label": "Figma", "value": 44, "display": "44%" },
-        { "label": "AI and machine learning", "value": 19, "display": "19%" },
-        { "label": "Photoshop", "value": 17, "display": "17%" },
-        { "label": "Illustrator", "value": 14, "display": "14%" },
-        { "label": "Creative Cloud", "value": 10, "display": "10%" },
-        { "label": "After Effects", "value": 9, "display": "9%" }
-      ],
-      "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
+        { "name": "Ashby", "url": "https://jobs.ashbyhq.com/ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06", "asOf": "30 Nov 2026" },
+        { "name": "Legora", "url": "https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d", "asOf": "30 Nov 2026" },
+        { "name": "Neko Health", "url": "https://jobs.ashbyhq.com/neko-health/bc21b16d-34d1-4b25-9ab3-7d4317d2d9db", "asOf": "30 Nov 2026" },
+        { "name": "Reedsy", "url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937", "asOf": "30 Nov 2026" },
+        { "name": "Raisin", "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101", "asOf": "30 Nov 2026" }
       ]
     },
     {
       "id": "years",
-      "type": "metric",
-      "region": "craft",
-      "kicker": "Craft",
-      "title": "Years asked, when an ad states them",
-      "value": "5 yrs",
-      "detail": "The middle minimum on Ashney's Europe page. 49% of open roles state a number. 7% ask for 10 years or more.",
+      "type": "pair",
+      "region": "titles",
+      "kicker": "Seniority",
+      "title": "The floor they print",
+      "detail": "Where a number of years is written down. Six ads do not print one. No title in the sixteen contains the word junior.",
+      "left": {
+        "value": "7",
+        "label": "Say 5 years or more",
+        "note": "Raisin, n8n, Proton, Capgemini, Reedsy, Polarsteps, Gigs. GetYourGuide says 6."
+      },
+      "right": {
+        "value": "0",
+        "label": "Titles that say junior",
+        "note": "Ashby mentions a separate junior design engineer post. That post was not the one opened."
+      },
       "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
+        { "name": "GetYourGuide", "url": "https://jobs.ashbyhq.com/GetYourGuide/701ca8e8-8482-43bd-8044-008d0caad8af", "asOf": "30 Nov 2026" },
+        { "name": "Qonto", "url": "https://jobs.ashbyhq.com/qonto/d72dafb3-8f5b-4748-908f-5ef806af7b0c", "asOf": "30 Nov 2026" },
+        { "name": "Ashby", "url": "https://jobs.ashbyhq.com/ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "austria-ai",
-      "type": "metric",
-      "region": "craft",
-      "kicker": "Craft",
-      "title": "Austrian design ads with an AI keyword",
-      "value": "22%",
-      "detail": "Graphic and design ads on karriere.at, January through June 2026. The highest share of any field. IT was 18%. Across every field, 5% of ads matched the study's AI word list.",
-      "aside": "One Austrian board, and a keyword count. It covers graphic design as well as product design. The press release is in German. It is not the 19% on Ashney's Europe page.",
+      "id": "qonto-years",
+      "type": "note",
+      "region": "titles",
+      "kicker": "Seniority",
+      "title": "Two ads print a lower floor",
+      "detail": "Qonto asks for 2 or more years shipping digital products. Ashby’s mid and senior design engineer post asks for 2 or more years, and says internships do not count.",
       "sources": [
-        {
-          "name": "karriere.at",
-          "url": "https://content.karriere.at/assets/downloads/Presse/PI_karriere_at_KI-Jobs_Update_260921.pdf",
-          "asOf": "21 Sep 2026"
-        }
+        { "name": "Qonto", "url": "https://jobs.ashbyhq.com/qonto/d72dafb3-8f5b-4748-908f-5ef806af7b0c", "asOf": "30 Nov 2026" },
+        { "name": "Ashby", "url": "https://jobs.ashbyhq.com/ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06", "asOf": "30 Nov 2026" }
       ]
     },
     {
-      "id": "employers",
-      "type": "list",
-      "region": "craft",
-      "kicker": "Employers",
-      "title": "Most open product designer roles",
-      "detail": "Ashney's Europe page, 25 Nov 2026. The eight largest together hold 10% of the 709. The work is spread across 519 companies.",
+      "id": "where",
+      "type": "bands",
+      "region": "place",
+      "kicker": "Place",
+      "title": "A city, or a list of countries",
+      "detail": "Eleven ads are tied to a city, including hybrid weeks in the office. Five are remote across a list of countries.",
       "items": [
-        { "label": "Dutch central government", "value": "13" },
-        { "label": "Nordic Investin Group", "value": "13" },
-        { "label": "Deploja AB", "value": "9" },
-        { "label": "Capgemini", "value": "8" },
-        { "label": "Dept", "value": "7" },
-        { "label": "iLogos", "value": "7" },
-        { "label": "EY", "value": "6" },
-        { "label": "PwC", "value": "6" }
+        { "label": "Remote list", "value": 5, "display": "5", "tone": "soft" },
+        { "label": "A city", "value": 11, "display": "11", "tone": "dark" }
       ],
       "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
+        { "name": "n8n", "url": "https://jobs.ashbyhq.com/n8n/fe05c209-8069-4a88-aeba-8da23488cd30", "asOf": "30 Nov 2026" },
+        { "name": "Polarsteps", "url": "https://jobs.ashbyhq.com/polarsteps/b939ef6f-0266-4710-8c38-26c784578b3d", "asOf": "30 Nov 2026" }
+      ]
+    },
+    {
+      "id": "cities",
+      "type": "list",
+      "region": "place",
+      "kicker": "Place",
+      "title": "Where the city ads sit",
+      "detail": "Counted by the first EU city on the posting. Qonto also names Berlin, Milan, and Barcelona. Gigs also names Berlin. Proton and Neko Health also name London. Proton is on-site. Legora is on-site.",
+      "items": [
+        { "label": "Berlin", "value": "4" },
+        { "label": "Amsterdam", "value": "2" },
+        { "label": "Paris", "value": "2" },
+        { "label": "Stockholm", "value": "2" },
+        { "label": "Poland, three cities", "value": "1" }
+      ],
+      "sources": [
+        { "name": "Raisin", "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101", "asOf": "30 Nov 2026" },
+        { "name": "Trading212", "url": "https://jobs.ashbyhq.com/trading212/3067c105-cd91-4d2d-85e7-9a5fff4f62f0", "asOf": "30 Nov 2026" },
+        { "name": "GetYourGuide", "url": "https://jobs.ashbyhq.com/GetYourGuide/701ca8e8-8482-43bd-8044-008d0caad8af", "asOf": "30 Nov 2026" },
+        { "name": "Bolt", "url": "https://jobs.ashbyhq.com/bolt.eu-2/6b9af0d9-d5a7-4b97-a95b-e15a8f57253d", "asOf": "30 Nov 2026" },
+        { "name": "Polarsteps", "url": "https://jobs.ashbyhq.com/polarsteps/b939ef6f-0266-4710-8c38-26c784578b3d", "asOf": "30 Nov 2026" },
+        { "name": "Gigs", "url": "https://jobs.ashbyhq.com/gigs/897811ff-debc-4787-8010-a35f09da2f3c", "asOf": "30 Nov 2026" },
+        { "name": "Proton", "url": "https://job-boards.greenhouse.io/proton/jobs/4908174101", "asOf": "30 Nov 2026" },
+        { "name": "Qonto", "url": "https://jobs.ashbyhq.com/qonto/d72dafb3-8f5b-4748-908f-5ef806af7b0c", "asOf": "30 Nov 2026" },
+        { "name": "Legora", "url": "https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d", "asOf": "30 Nov 2026" },
+        { "name": "Neko Health", "url": "https://jobs.ashbyhq.com/neko-health/bc21b16d-34d1-4b25-9ab3-7d4317d2d9db", "asOf": "30 Nov 2026" },
+        { "name": "Capgemini", "url": "https://careers.capgemini.com/job/Gda%C5%84sk-Senior-UXUI-Designer/1455238033/", "asOf": "30 Nov 2026" }
+      ]
+    },
+    {
+      "id": "pay",
+      "type": "list",
+      "region": "place",
+      "kicker": "Pay",
+      "title": "Euro ranges the ad prints",
+      "detail": "Five of the sixteen print one. They are not the same level, and one includes a holiday allowance, so they are not averaged.",
+      "items": [
+        { "label": "Gigs, senior, EU", "value": "€105–125k" },
+        { "label": "Polarsteps, Amsterdam", "value": "€75–90k" },
+        { "label": "Ashby, design engineer", "value": "€60–145k" },
+        { "label": "Reedsy, remote", "value": "€60–100k" },
+        { "label": "Proton, Paris", "value": "€49–90k" }
+      ],
+      "sources": [
+        { "name": "Gigs", "url": "https://jobs.ashbyhq.com/gigs/897811ff-debc-4787-8010-a35f09da2f3c", "asOf": "30 Nov 2026" },
+        { "name": "Polarsteps", "url": "https://jobs.ashbyhq.com/polarsteps/b939ef6f-0266-4710-8c38-26c784578b3d", "asOf": "30 Nov 2026" },
+        { "name": "Ashby", "url": "https://jobs.ashbyhq.com/ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06", "asOf": "30 Nov 2026" },
+        { "name": "Reedsy", "url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937", "asOf": "30 Nov 2026" },
+        { "name": "Proton", "url": "https://job-boards.greenhouse.io/proton/jobs/4908174101", "asOf": "30 Nov 2026" }
+      ]
+    },
+    {
+      "id": "french",
+      "type": "note",
+      "region": "place",
+      "kicker": "Place",
+      "title": "One ad makes French the job",
+      "detail": "Pennylane is remote across Europe and still requires French. The line is specific: you must be able to run user interviews in French. The other fifteen do not print a local-language requirement in the text that was read.",
+      "sources": [
+        { "name": "Pennylane", "url": "https://jobs.ashbyhq.com/pennylane/d0918e54-49c5-42be-9e97-66b1186a4b66", "asOf": "30 Nov 2026" }
       ]
     },
     {
@@ -577,195 +325,11 @@
       "type": "note",
       "region": "all",
       "kicker": "Method",
-      "title": "How to read a number here",
-      "detail": "Get U Hired counts unique public postings for product design, UI, and UX over about 89 days, inside the European Union or one member state. Ashney counts product designer roles still open on its Europe page. karriere.at counted AI keywords in Austrian ads for the first half of 2026. A percent on one card is a different question from a percent on the next.",
-      "aside": "No figure on this board is calculated. Country pages were read on 30 Nov 2026 and the live pages move daily. Last updated 30 Nov 2026.",
+      "title": "How an ad got into the sixteen",
+      "detail": "On 30 Nov 2026 Grok searched company career pages for product designer, UX/UI designer, and design engineer roles listing an EU country, then opened the page. A closed page was dropped. A US-only page was dropped. The set follows what those searches returned. It is not a random draw of EU design hiring, and it is not a count of how many ads exist.",
+      "aside": "Capgemini’s Poland ad was posted 6 Nov 2026. The other fifteen were open when opened. Addresses of the sixteen sit in data/signals.json for the next reading. They are not the page.",
       "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Get U Hired, method",
-          "url": "https://getuhired.co/methodology",
-          "asOf": "30 Nov 2026"
-        },
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        },
-        {
-          "name": "karriere.at",
-          "url": "https://content.karriere.at/assets/downloads/Presse/PI_karriere_at_KI-Jobs_Update_260921.pdf",
-          "asOf": "21 Sep 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-eu",
-      "type": "reading",
-      "region": "market",
-      "kicker": "Board",
-      "title": "Product design, UI, and UX jobs in the EU",
-      "detail": "Get U Hired's European Union page: the 89-day flow, seniority, workplace, advertised pay, and the Figma count.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/regions/eu/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-method",
-      "type": "reading",
-      "region": "market",
-      "kicker": "Method",
-      "title": "How Get U Hired counts a posting",
-      "detail": "Public ads, deduplicated per employer, rebuilt daily. The published figures are aggregates, not the ads themselves.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/methodology",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-ashney",
-      "type": "reading",
-      "region": "market",
-      "kicker": "Board",
-      "title": "Product designer jobs in Europe",
-      "detail": "Ashney's weekly Europe issue: open roles, the 30-day pace, skills, remote share, and years asked.",
-      "sources": [
-        {
-          "name": "Ashney",
-          "url": "https://www.ashney.ai/market/design/europe",
-          "asOf": "25 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-de",
-      "type": "reading",
-      "region": "countries",
-      "kicker": "Country",
-      "title": "Germany",
-      "detail": "421 postings, 1 Sep to 29 Nov 2026. The weekly line moved from 37 to 35. Median advertised pay €64,500.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/de/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-fr",
-      "type": "reading",
-      "region": "countries",
-      "kicker": "Country",
-      "title": "France",
-      "detail": "418 postings, 24 Aug to 20 Nov 2026. The weekly line moved from 28 to 37. Consulting is 32% of the ads.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/fr/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-es",
-      "type": "reading",
-      "region": "countries",
-      "kicker": "Country",
-      "title": "Spain",
-      "detail": "250 postings, 29 Aug to 24 Nov 2026. The weekly line moved from 30 to 14. Hybrid is 36%, the highest in this set.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/es/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-nl",
-      "type": "reading",
-      "region": "countries",
-      "kicker": "Country",
-      "title": "Netherlands",
-      "detail": "249 postings, 29 Aug to 26 Nov 2026. On-site is 78%. Fully remote is 4%.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/nl/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-se",
-      "type": "reading",
-      "region": "countries",
-      "kicker": "Country",
-      "title": "Sweden",
-      "detail": "171 postings, 24 Aug to 20 Nov 2026. On-site is 78%. The page says 0% of postings disclose pay.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/se/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-pl",
-      "type": "reading",
-      "region": "countries",
-      "kicker": "Country",
-      "title": "Poland",
-      "detail": "166 postings, 3 Sep to 30 Nov 2026. Consulting is 37%. The page says 1% of postings disclose pay.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/pl/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-it",
-      "type": "reading",
-      "region": "countries",
-      "kicker": "Country",
-      "title": "Italy",
-      "detail": "120 postings, 3 Sep to 29 Nov 2026. Entry level is 46% of the ads, against 59% mid-senior on the EU page.",
-      "sources": [
-        {
-          "name": "Get U Hired",
-          "url": "https://getuhired.co/insights/roles/product-design-ui-ux/markets/it/",
-          "asOf": "30 Nov 2026"
-        }
-      ]
-    },
-    {
-      "id": "read-karriere",
-      "type": "reading",
-      "region": "craft",
-      "kicker": "Study",
-      "title": "karriere.at AI-keyword study",
-      "detail": "Austrian press release, in German. Graphic and design led every field for AI keywords in the first half of 2026.",
-      "sources": [
-        {
-          "name": "karriere.at",
-          "url": "https://content.karriere.at/assets/downloads/Presse/PI_karriere_at_KI-Jobs_Update_260921.pdf",
-          "asOf": "21 Sep 2026"
-        }
+        { "name": "Capgemini", "url": "https://careers.capgemini.com/job/Gda%C5%84sk-Senior-UXUI-Designer/1455238033/", "asOf": "6 Nov 2026" }
       ]
     }
   ]

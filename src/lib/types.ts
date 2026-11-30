@@ -1,4 +1,4 @@
-export type Region = "all" | "market" | "countries" | "craft";
+export type Region = "all" | "wording" | "titles" | "place";
 
 export type Source = {
   name: string;
